@@ -8,7 +8,7 @@ import re
 from pathlib import Path
 
 ROOT = Path(__file__).parent
-SITE = "https://umangjzx.github.io/kanishka_Resume/"
+SITE = "https://kanishka-portfolio-lyart-eight.vercel.app/"
 TITLE = "Kanishka | Brand & Content Strategist, Coimbatore"
 DESC = ("Kanishka, Associate Brand Manager (Content) in Coimbatore. Case studies in D2C brand growth, "
         "creator marketing and Meta ads: 3.2x revenue, 5.4 ROAS.")

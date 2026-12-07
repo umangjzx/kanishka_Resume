@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://umangjzx.github.io/kanishka_Resume/sitemap.xml
+Sitemap: https://kanishka-portfolio-lyart-eight.vercel.app/sitemap.xml

@@ -8,4 +8,4 @@ Personal portfolio for Kanishka, Associate Brand Manager (Content), Coimbatore, 
 - `og-image.png`, `favicon.svg`, `robots.txt`, `sitemap.xml` – share image, icon and crawler files.
 - `Kanishka_Resume.pdf` – résumé download.
 
-Canonical / sitemap URLs assume GitHub Pages at https://umangjzx.github.io/kanishka_Resume/.
+Canonical / sitemap URLs point to the live site at https://kanishka-portfolio-lyart-eight.vercel.app/.
