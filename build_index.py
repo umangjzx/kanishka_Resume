@@ -66,14 +66,17 @@ head = f"""<meta name="viewport" content="width=device-width, initial-scale=1">
 <script type="application/ld+json">{json.dumps(person, ensure_ascii=False)}</script>"""
 
 s = (ROOT / "project" / "Main.dc.html").read_text(encoding="utf-8")
+helmet_match = re.search(r"<helmet>\s*(.*?)\s*</helmet>", s, flags=re.S)
+helmet_html = helmet_match.group(1) if helmet_match else ""
+s = re.sub(r"<helmet>.*?</helmet>\s*", "", s, flags=re.S)
 s = re.sub(r"<title>.*?</title>", f"<title>{TITLE_H}</title>", s, count=1)
-s = s.replace('<script src="./support.js"></script>', head)
-s = re.sub(r"</?x-dc>", "", s)
-s = re.sub(r"</?helmet>", "", s)
+s = s.replace('<script src="./support.js"></script>', head + ("\n" + helmet_html if helmet_html else ""))
+s = re.sub(r"</?x-dc>\s*", "", s)
 s = s.replace("{{accent}}", "#A65A38")
+s = s.replace("https://raw.githubusercontent.com/umangjzx/kanishka_Resume/main/Kanishka_Resume.pdf", "Kanishka_Resume.pdf")
 s = re.sub(r'<script type="text/x-dc"[^>]*>', "<script>class DCLogic{constructor(){this.props={}}}", s, count=1)
 s = re.sub(r"(class Component extends DCLogic.*)</script>",
-           lambda m: m.group(1) + "\nwindow.addEventListener('load',function(){new Component().componentDidMount();});</script>",
+           lambda m: m.group(1) + "\n(function(){var run=function(){new Component().componentDidMount();};if(document.readyState==='loading'){document.addEventListener('DOMContentLoaded',run);}else{run();}})();</script>",
            s, count=1, flags=re.S)
 (ROOT / "index.html").write_text(s, encoding="utf-8")
 print("index.html written", len(s), "bytes")

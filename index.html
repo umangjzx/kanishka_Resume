@@ -25,14 +25,14 @@
 <meta name="twitter:description" content="Kanishka, Associate Brand Manager (Content) in Coimbatore. Case studies in D2C brand growth, creator marketing and Meta ads: 3.2x revenue, 5.4 ROAS.">
 <meta name="twitter:image" content="https://kanishka-portfolio-lyart-eight.vercel.app/og-image.png">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "ProfilePage", "name": "Kanishka | Brand & Content Strategist, Coimbatore", "url": "https://kanishka-portfolio-lyart-eight.vercel.app/", "description": "Kanishka, Associate Brand Manager (Content) in Coimbatore. Case studies in D2C brand growth, creator marketing and Meta ads: 3.2x revenue, 5.4 ROAS.", "mainEntity": {"@type": "Person", "name": "Kanishka", "jobTitle": "Associate Brand Manager, Content", "url": "https://kanishka-portfolio-lyart-eight.vercel.app/", "image": "https://kanishka-portfolio-lyart-eight.vercel.app/og-image.png", "email": "mailto:kanishka24krk@gmail.com", "telephone": "+917540015860", "address": {"@type": "PostalAddress", "addressLocality": "Coimbatore", "addressCountry": "IN"}, "worksFor": {"@type": "Organization", "name": "Majestic Outfits (Profitstory.ai)"}, "alumniOf": {"@type": "CollegeOrUniversity", "name": "Bannari Amman Institute of Technology"}, "knowsLanguage": ["English", "Tamil", "Hindi", "Japanese"], "knowsAbout": ["Brand strategy", "Content strategy", "Creative direction", "Campaign strategy", "Influencer and creator marketing", "Performance creatives", "Meta Ads", "Consumer insight and research", "D2C brands"], "sameAs": ["https://www.linkedin.com/in/kanishka-k-r-a27789368/"]}}</script>
-</head>
-<body>
-
-
 <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Fraunces:opsz,wght@9..144,600;9..144,700&display=swap" rel="stylesheet">
 <style>
 html{scroll-behavior:smooth;scroll-padding-top:76px}
+.skip{position:fixed;left:16px;top:-80px;z-index:200;background:#261C18;color:#FAF6F0;padding:10px 18px;border-radius:999px;font-weight:700;font-size:14px;transition:top .2s}
+.skip:focus{top:16px}
+.grain{position:fixed;inset:0;pointer-events:none;z-index:100;opacity:.045;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='160' height='160' filter='url(%23n)'/%3E%3C/svg%3E");background-size:160px 160px}
 .navbar{transition:translate .35s cubic-bezier(.2,.7,.2,1),background .3s,box-shadow .3s}
 .navbar.sc{background:rgba(250,246,240,.9);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);box-shadow:0 1px 0 rgba(38,28,24,.1)}
 .navbar.hide{translate:0 -110%}
@@ -40,11 +40,16 @@ html{scroll-behavior:smooth;scroll-padding-top:76px}
 .line.on{background:#261C18;color:#FAF6F0}
 .dl:hover{background:#FAF6F0!important}
 .copy{transition:background .3s,color .3s,border-color .3s,translate .3s}.copy:hover{background:#E3A07C;color:#261C18;border-color:#E3A07C;translate:0 -3px}
-@media (max-width:640px){[data-name]{font-size:20.5vw!important}.navin{padding:8px 16px!important}.navlinks{gap:0 14px!important;font-size:14px!important}.navlinks .btn{padding:0 14px!important;font-size:13px}}
-body{margin:0;background:#FAF6F0;font-family:'DM Sans',system-ui,sans-serif;color:#261C18;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+.jump{transition:background .25s,color .25s,border-color .25s,translate .25s}.jump:hover{background:#261C18!important;color:#FAF6F0!important;border-color:#261C18!important;translate:0 -2px}
+.tbar{appearance:none;border:0;background:transparent;padding:0;margin:0;cursor:pointer;font:inherit;color:inherit}
+.tbar .tfill{transition:transform .25s cubic-bezier(.2,.7,.2,1),filter .25s,background .25s}
+.tbar:hover .tfill,.tbar:focus-visible .tfill,.tbar.is-active .tfill{filter:brightness(.92);transform:scaleX(1.04)}
+.tbar.is-active .tval{color:#A65A38}
+@media (max-width:640px){[data-name]{font-size:18.5vw!important}.navin{padding:8px 16px!important}.navlinks{gap:0 14px!important;font-size:14px!important}.navlinks .btn{padding:0 14px!important;font-size:13px}}
+body{margin:0;background:#FAF6F0;font-family:'DM Sans',system-ui,sans-serif;color:#261C18;-webkit-font-smoothing:antialiased;overflow-x:hidden;overflow-x:clip}
 ::selection{background:#A65A38;color:#fff}
 a{color:inherit;text-decoration:none}
-a:focus-visible{outline:3px solid #A65A38;outline-offset:3px}
+a:focus-visible,button:focus-visible{outline:3px solid #A65A38;outline-offset:3px}
 .ul{background:linear-gradient(currentColor,currentColor) left bottom/0 2px no-repeat;transition:background-size .4s cubic-bezier(.2,.7,.2,1),color .3s;padding-bottom:3px}
 .ul:hover{background-size:100% 2px;color:#A65A38}
 .dark .ul:hover,.dark a.hl:hover{color:#E3A07C}
@@ -61,23 +66,26 @@ a:focus-visible{outline:3px solid #A65A38;outline-offset:3px}
 @keyframes ping{from{transform:scale(1);opacity:.55}to{transform:scale(2.8);opacity:0}}
 @keyframes bar{to{transform:scaleX(1)}}
 @keyframes grow{from{transform:scaleY(0)}to{transform:scaleY(1)}}
-@keyframes ltr{from{opacity:0;transform:translateY(60%) rotate(4deg)}to{opacity:1;transform:none}}
 .rise{animation:rise .95s cubic-bezier(.2,.7,.2,1) both;animation-delay:var(--d,0s)}
-.ltr{display:inline-block;animation:ltr 1s cubic-bezier(.2,.7,.2,1) both;animation-delay:var(--d,0s)}
 @keyframes inkfill{0%{color:transparent;-webkit-text-stroke:1.5px var(--c);background-position:0 0;opacity:0;transform:translateY(10%)}12%{opacity:1;transform:none}82%{color:transparent;-webkit-text-stroke:1.5px var(--c);background-position:0 100%}100%{color:var(--c);-webkit-text-stroke:0 var(--c);background-position:0 100%}}
 .ink{display:inline-block;color:var(--c);background:linear-gradient(to top,var(--c) 50%,transparent 50%) 0 0/100% 200% no-repeat;-webkit-background-clip:text;background-clip:text;animation:inkfill 1.4s cubic-bezier(.45,0,.2,1) both;animation-delay:var(--d,0s)}
 .fl{animation:fl 7s ease-in-out infinite}
 .mq{animation:mq 36s linear infinite}.mqw:hover .mq{animation-play-state:paused}
 .ping{animation:ping 2s ease-out infinite}
 .grow{transform-origin:bottom}
+.reveal.fb-wait{opacity:0;transform:translateY(28px)}
+.reveal.fb-in{animation:rise .7s cubic-bezier(.2,.7,.2,1) both}
+.grow.fb-wait{transform:scaleY(0)}
+.grow.fb-in{animation:grow .75s cubic-bezier(.2,.7,.2,1) both}
 @supports (animation-timeline:view()){.reveal{animation:rise linear both;animation-timeline:view();animation-range:entry var(--a,0%) entry var(--b,40%)}.grow{animation:grow linear both;animation-timeline:view();animation-range:entry 25% entry 85%}.prog{animation:bar linear both;animation-timeline:scroll(root)}}
-@keyframes fadeonly{from{opacity:0}to{opacity:1}}
-@keyframes inkfade{0%{color:transparent;-webkit-text-stroke:1.5px var(--c);background-position:0 0;opacity:0}12%{opacity:1}82%{color:transparent;-webkit-text-stroke:1.5px var(--c);background-position:0 100%}100%{color:var(--c);-webkit-text-stroke:0 var(--c);background-position:0 100%}}
+@media print{.navbar,.prog,.grain,.skip,.mqw{display:none!important}*{animation:none!important;transition:none!important}[data-card]{position:static!important;transform:none!important;filter:none!important;margin-top:0!important;border-radius:0!important;break-inside:avoid-page}.reveal,.grow{opacity:1!important;transform:none!important}body{background:#fff!important}}
 </style>
-
+</head>
+<body>
 <div style="width:100%;display:flex;flex-direction:column;font-family:'DM Sans',system-ui,sans-serif;color:#261C18;background:#FAF6F0">
+<a class="skip" href="#main">Skip to main content</a>
 <div class="prog" style="position:fixed;top:0;left:0;right:0;height:3px;background:#A65A38;transform:scaleX(0);transform-origin:left;z-index:101"></div>
-<svg aria-hidden="true" style="position:fixed;top:0;left:0;width:100%;height:100%;pointer-events:none;z-index:100;opacity:.06;mix-blend-mode:multiply"><filter id="grain"><feTurbulence type="fractalNoise" baseFrequency=".8" numOctaves="2" stitchTiles="stitch"/></filter><rect width="100%" height="100%" filter="url(#grain)"/></svg>
+<div class="grain" aria-hidden="true"></div>
 
 <!-- NAV -->
 <header class="navbar" data-navbar style="position:sticky;top:0;z-index:90;width:100%">
@@ -108,9 +116,13 @@ a:focus-visible{outline:3px solid #A65A38;outline-offset:3px}
 <p style="margin:0;font-family:'Fraunces',serif;font-weight:600;font-size:22px;line-height:1.25">Associate Brand Manager – Content</p>
 <p style="margin:0;font-size:18px;line-height:1.6;color:#4A3F39">End-to-end brand and content ownership across two D2C brands: audience insight, campaign ideation, creative direction and shoot production, creator marketing, and research-led ads and social.</p>
 </div>
-<div class="rise" style="--d:1s;display:flex;flex-wrap:wrap;gap:16px">
+<div class="rise" style="--d:1s;display:flex;flex-wrap:wrap;align-items:center;gap:14px 16px">
 <a class="btn fill" href="#work" style="min-height:56px;box-sizing:border-box;display:flex;align-items:center;padding:0 30px;background:#261C18;color:#FAF6F0;border-radius:999px;font-weight:700;font-size:16px">View case studies<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="margin-left:10px"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
 <a class="btn line" href="mailto:kanishka24krk@gmail.com" style="min-height:56px;box-sizing:border-box;display:flex;align-items:center;padding:0 30px;border:1.5px solid #261C18;border-radius:999px;font-weight:700;font-size:16px">Say hello</a>
+<div style="display:flex;flex-wrap:wrap;align-items:center;gap:8px 20px;padding-left:4px;font-size:15px;font-weight:600;color:#4A3F39">
+<a href="Kanishka_Resume.pdf" target="_blank" rel="noopener" style="min-height:44px;display:inline-flex;align-items:center;gap:6px"><span class="ul">Résumé (PDF)</span></a>
+<a href="https://www.linkedin.com/in/kanishka-k-r-a27789368/" target="_blank" rel="noopener" style="min-height:44px;display:inline-flex;align-items:center;gap:6px"><span class="ul">LinkedIn</span></a>
+</div>
 </div>
 </div>
 
@@ -157,23 +169,35 @@ a:focus-visible{outline:3px solid #A65A38;outline-offset:3px}
 </section>
 
 <!-- WORK INTRO -->
-<section id="work" style="max-width:1280px;width:100%;box-sizing:border-box;margin:0 auto;padding:112px 32px 64px;display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:20px 48px">
+<section id="work" style="max-width:1280px;width:100%;box-sizing:border-box;margin:0 auto;padding:112px 32px 64px;display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:24px 48px">
 <div class="reveal" style="display:flex;flex-direction:column;gap:16px">
-<span style="font-size:14px;font-weight:700;letter-spacing:0.14em;text-transform:uppercase;color:#7A3F22">Selected work</span>
+<span data-decode style="font-size:14px;font-weight:700;letter-spacing:0.14em;text-transform:uppercase;color:#7A3F22">Selected work</span>
 <h2 style="margin:0;font-family:'Fraunces',serif;font-weight:700;font-size:clamp(40px,6vw,88px);letter-spacing:-0.03em;line-height:.98">Three stories,<br>one outcome.</h2>
 </div>
-<p class="reveal" style="--a:8%;--b:48%;margin:0;max-width:420px;font-size:18px;line-height:1.6;color:#4A3F39">Each began with an audience, ended with sales, and had a creative idea in between. Read them in order, or jump to the one you need.</p>
+<div class="reveal" style="--a:8%;--b:48%;max-width:440px;display:flex;flex-direction:column;gap:18px">
+<p style="margin:0;font-size:18px;line-height:1.6;color:#4A3F39">Each began with an audience, ended with sales, and had a creative idea in between. Read them in order, or jump to the one you need.</p>
+<div style="display:flex;flex-wrap:wrap;gap:8px" aria-label="Jump to case study">
+<a class="jump" href="#case-tiny-dreams" style="min-height:38px;display:inline-flex;align-items:center;padding:0 16px;border:1.5px solid #261C18;border-radius:999px;font-size:14px;font-weight:600;background:#FAF6F0;color:#261C18">01 · Tiny Dreams</a>
+<a class="jump" href="#case-le-brownie" style="min-height:38px;display:inline-flex;align-items:center;padding:0 16px;border:1.5px solid #261C18;border-radius:999px;font-size:14px;font-weight:600;background:#FAF6F0;color:#261C18">02 · Le Brownie</a>
+<a class="jump" href="#case-creators" style="min-height:38px;display:inline-flex;align-items:center;padding:0 16px;border:1.5px solid #261C18;border-radius:999px;font-size:14px;font-weight:600;background:#FAF6F0;color:#261C18">03 · Creators</a>
+</div>
+</div>
 </section>
 
 <!-- CASE 01 · TINY DREAMS -->
 <div data-stack>
-<section data-card style="background:#EBD2C0;border-radius:40px 40px 0 0;position:relative">
+<section id="case-tiny-dreams" data-card style="background:#EBD2C0;border-radius:40px 40px 0 0;position:relative;scroll-margin-top:76px">
 <div style="max-width:1280px;margin:0 auto;box-sizing:border-box;padding:104px 32px;display:flex;flex-direction:column;gap:64px">
 <div class="reveal" style="display:flex;flex-wrap:wrap;align-items:flex-end;gap:16px 40px">
 <span aria-hidden="true" style="font-family:'Fraunces',serif;font-weight:700;font-size:clamp(88px,13vw,196px);line-height:.8;letter-spacing:-0.05em;color:#A65A38">01</span>
 <div style="flex:1 1 360px;display:flex;flex-direction:column;gap:14px">
 <span style="font-size:14px;font-weight:700;letter-spacing:0.14em;text-transform:uppercase;color:#7A3F22">Case study · Tiny Dreams · D2C babywear</span>
 <h3 style="margin:0;font-family:'Fraunces',serif;font-weight:700;font-size:clamp(34px,4.6vw,64px);line-height:1.04;letter-spacing:-0.025em">A D2C babywear brand with zero sales</h3>
+<div style="display:flex;flex-wrap:wrap;gap:8px;margin-top:4px">
+<span style="background:rgba(250,246,240,.72);border-radius:999px;padding:6px 14px;font-size:13px;font-weight:600;color:#261C18">Jan – Oct 2026</span>
+<span style="background:rgba(250,246,240,.72);border-radius:999px;padding:6px 14px;font-size:13px;font-weight:600;color:#261C18">Meta Ads · UGC · Instagram</span>
+<span style="background:#261C18;border-radius:999px;padding:6px 14px;font-size:13px;font-weight:700;color:#E3A07C">3.2x Revenue</span>
+</div>
 </div>
 </div>
 <div style="display:flex;flex-wrap:wrap;gap:36px 40px">
@@ -184,15 +208,16 @@ a:focus-visible{outline:3px solid #A65A38;outline-offset:3px}
 
 <div style="display:flex;flex-wrap:wrap;gap:24px">
 <div class="reveal" style="--a:0%;--b:45%;flex:1.3 1 460px;display:flex"><div style="flex:1;box-sizing:border-box;background:#FAF6F0;border-radius:28px;padding:36px;display:flex;flex-direction:column;gap:22px">
-<div style="display:flex;flex-direction:column;gap:6px"><h4 style="margin:0;font-family:'Fraunces',serif;font-weight:700;font-size:26px">TACoS by month, 2026</h4><p style="margin:0;font-size:14px;color:#5E524B">Lower is better. TACoS = ad spend ÷ total revenue.</p></div>
-<div role="img" aria-label="Bar chart of TACoS by month: June 109 percent, July 48, August 49, September 81, October 85" style="display:flex;align-items:flex-end;gap:14px;height:270px;border-bottom:2px solid #261C18">
-<div style="flex:1;height:100%;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;gap:8px"><span style="font-weight:700;font-size:15px" data-count>109%</span><div class="grow" style="width:100%;height:220px;background:#D6C3B0;border-radius:10px 10px 0 0"></div></div>
-<div style="flex:1;height:100%;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;gap:8px"><span style="font-weight:700;font-size:15px" data-count>48%</span><div class="grow" style="width:100%;height:97px;background:#A65A38;border-radius:10px 10px 0 0"></div></div>
-<div style="flex:1;height:100%;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;gap:8px"><span style="font-weight:700;font-size:15px" data-count>49%</span><div class="grow" style="width:100%;height:99px;background:#A65A38;border-radius:10px 10px 0 0"></div></div>
-<div style="flex:1;height:100%;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;gap:8px"><span style="font-weight:700;font-size:15px" data-count>81%</span><div class="grow" style="width:100%;height:164px;background:#D6C3B0;border-radius:10px 10px 0 0"></div></div>
-<div style="flex:1;height:100%;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;gap:8px"><span style="font-weight:700;font-size:15px" data-count>85%</span><div class="grow" style="width:100%;height:172px;background:#D6C3B0;border-radius:10px 10px 0 0"></div></div>
+<div style="display:flex;flex-direction:column;gap:6px"><h4 style="margin:0;font-family:'Fraunces',serif;font-weight:700;font-size:26px">TACoS by month, 2026</h4><p style="margin:0;font-size:14px;color:#5E524B">Lower is better. TACoS = ad spend ÷ total revenue. Tap a bar for details.</p></div>
+<div role="group" aria-label="Bar chart of TACoS by month: June 109 percent, July 48, August 49, September 81, October 85" style="display:flex;align-items:flex-end;gap:14px;height:270px;border-bottom:2px solid #261C18">
+<button type="button" class="tbar" data-tbar="Jun 2026: 109% TACoS — initial baseline month" aria-pressed="false" style="flex:1;height:100%;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;gap:8px"><span class="tval" style="font-weight:700;font-size:15px" data-count>109%</span><span class="grow tfill" style="display:block;width:100%;height:220px;background:#D6C3B0;border-radius:10px 10px 0 0"></span></button>
+<button type="button" class="tbar is-active" data-tbar="Jul 2026: 48% TACoS — revenue grew 112% while ad spend fell 6%" aria-pressed="true" style="flex:1;height:100%;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;gap:8px"><span class="tval" style="font-weight:700;font-size:15px" data-count>48%</span><span class="grow tfill" style="display:block;width:100%;height:97px;background:#A65A38;border-radius:10px 10px 0 0"></span></button>
+<button type="button" class="tbar" data-tbar="Aug 2026: 49% TACoS — ad spend scaled 53% with TACoS holding steady" aria-pressed="false" style="flex:1;height:100%;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;gap:8px"><span class="tval" style="font-weight:700;font-size:15px" data-count>49%</span><span class="grow tfill" style="display:block;width:100%;height:99px;background:#A65A38;border-radius:10px 10px 0 0"></span></button>
+<button type="button" class="tbar" data-tbar="Sep 2026: 81% TACoS" aria-pressed="false" style="flex:1;height:100%;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;gap:8px"><span class="tval" style="font-weight:700;font-size:15px" data-count>81%</span><span class="grow tfill" style="display:block;width:100%;height:164px;background:#D6C3B0;border-radius:10px 10px 0 0"></span></button>
+<button type="button" class="tbar" data-tbar="Oct 2026: 85% TACoS" aria-pressed="false" style="flex:1;height:100%;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;gap:8px"><span class="tval" style="font-weight:700;font-size:15px" data-count>85%</span><span class="grow tfill" style="display:block;width:100%;height:172px;background:#D6C3B0;border-radius:10px 10px 0 0"></span></button>
 </div>
 <div style="display:flex;gap:14px;font-size:15px;font-weight:700;text-align:center"><span style="flex:1">Jun</span><span style="flex:1">Jul</span><span style="flex:1">Aug</span><span style="flex:1">Sep</span><span style="flex:1">Oct</span></div>
+<div data-tacos-readout aria-live="polite" style="background:#F1E9DE;border-radius:14px;padding:12px 16px;font-size:14px;font-weight:600;color:#261C18">Jul 2026: 48% TACoS — revenue grew 112% while ad spend fell 6%</div>
 <p style="margin:0;font-size:15px;line-height:1.55;color:#4A3F39">First sale in April. July revenue grew 112% while ad spend fell 6%. In August, ad spend scaled 53% with TACoS holding steady.</p>
 </div></div>
 <div class="reveal" style="--a:10%;--b:55%;flex:1 1 220px;display:flex"><div class="panel" style="flex:1;min-height:440px;position:relative;overflow:hidden;background:#E3C7B5;border-radius:28px">
@@ -244,13 +269,18 @@ a:focus-visible{outline:3px solid #A65A38;outline-offset:3px}
 </section>
 
 <!-- CASE 02 · LE BROWNIE -->
-<section data-card style="background:#F0D2A8;border-radius:40px 40px 0 0;position:relative;margin-top:-40px">
+<section id="case-le-brownie" data-card style="background:#F0D2A8;border-radius:40px 40px 0 0;position:relative;margin-top:-40px;scroll-margin-top:76px">
 <div style="max-width:1280px;margin:0 auto;box-sizing:border-box;padding:104px 32px;display:flex;flex-direction:column;gap:64px">
 <div class="reveal" style="display:flex;flex-wrap:wrap;align-items:flex-end;gap:16px 40px">
 <span aria-hidden="true" style="font-family:'Fraunces',serif;font-weight:700;font-size:clamp(88px,13vw,196px);line-height:.8;letter-spacing:-0.05em;color:#A65A38">02</span>
 <div style="flex:1 1 360px;display:flex;flex-direction:column;gap:14px">
 <span style="font-size:14px;font-weight:700;letter-spacing:0.14em;text-transform:uppercase;color:#7A3F22">Case study · Le Brownie · D2C desserts</span>
 <h3 style="margin:0;font-family:'Fraunces',serif;font-weight:700;font-size:clamp(34px,4.6vw,64px);line-height:1.04;letter-spacing:-0.025em">A new name, weeks before Diwali, the peak sales season</h3>
+<div style="display:flex;flex-wrap:wrap;gap:8px;margin-top:4px">
+<span style="background:rgba(250,246,240,.72);border-radius:999px;padding:6px 14px;font-size:13px;font-weight:600;color:#261C18">Aug – Diwali 2026</span>
+<span style="background:rgba(250,246,240,.72);border-radius:999px;padding:6px 14px;font-size:13px;font-weight:600;color:#261C18">Rebrand · Website · 25-Setup Shoot</span>
+<span style="background:#261C18;border-radius:999px;padding:6px 14px;font-size:13px;font-weight:700;color:#E3A07C">5.4x ROAS</span>
+</div>
 </div>
 </div>
 <div style="display:flex;flex-wrap:wrap;gap:36px 40px">
@@ -337,13 +367,18 @@ a:focus-visible{outline:3px solid #A65A38;outline-offset:3px}
 </section>
 
 <!-- CASE 03 · CREATORS -->
-<section data-card class="dark" style="background:#261C18;color:#FAF6F0;border-radius:40px 40px 0 0;position:relative;margin-top:-40px">
+<section id="case-creators" data-card class="dark" style="background:#261C18;color:#FAF6F0;border-radius:40px 40px 0 0;position:relative;margin-top:-40px;scroll-margin-top:76px">
 <div style="max-width:1280px;margin:0 auto;box-sizing:border-box;padding:104px 32px;display:flex;flex-direction:column;gap:64px">
 <div class="reveal" style="display:flex;flex-wrap:wrap;align-items:flex-end;gap:16px 40px">
 <span aria-hidden="true" style="font-family:'Fraunces',serif;font-weight:700;font-size:clamp(88px,13vw,196px);line-height:.8;letter-spacing:-0.05em;color:#E3A07C">03</span>
 <div style="flex:1 1 360px;display:flex;flex-direction:column;gap:14px">
 <span style="font-size:14px;font-weight:700;letter-spacing:0.14em;text-transform:uppercase;color:#E3A07C">Case study · Influencer marketing · both brands</span>
 <h3 style="margin:0;font-family:'Fraunces',serif;font-weight:700;font-size:clamp(34px,4.6vw,64px);line-height:1.04;letter-spacing:-0.025em">Creator-led reach on a lean budget</h3>
+<div style="display:flex;flex-wrap:wrap;gap:8px;margin-top:4px">
+<span style="background:#35271F;border-radius:999px;padding:6px 14px;font-size:13px;font-weight:600;color:#E8DDD0">Tiny Dreams &amp; Le Brownie</span>
+<span style="background:#35271F;border-radius:999px;padding:6px 14px;font-size:13px;font-weight:600;color:#E8DDD0">Barter Collaborations</span>
+<span style="background:#E3A07C;border-radius:999px;padding:6px 14px;font-size:13px;font-weight:700;color:#261C18">35+ Creators</span>
+</div>
 </div>
 </div>
 <div style="display:flex;flex-wrap:wrap;gap:36px 40px">
@@ -373,7 +408,7 @@ a:focus-visible{outline:3px solid #A65A38;outline-offset:3px}
 <!-- BRAND MANAGEMENT -->
 <section style="max-width:1280px;width:100%;box-sizing:border-box;margin:0 auto;padding:112px 32px 80px;display:flex;flex-direction:column;gap:48px">
 <div class="reveal" style="display:flex;flex-direction:column;gap:16px">
-<span style="font-size:14px;font-weight:700;letter-spacing:0.14em;text-transform:uppercase;color:#7A3F22">Across both brands</span>
+<span data-decode style="font-size:14px;font-weight:700;letter-spacing:0.14em;text-transform:uppercase;color:#7A3F22">Across both brands</span>
 <h2 style="margin:0;font-family:'Fraunces',serif;font-weight:700;font-size:clamp(36px,5vw,72px);letter-spacing:-0.03em;line-height:1">Running the brand behind the creative.</h2>
 </div>
 <div style="display:flex;flex-wrap:wrap;gap:20px">
@@ -381,6 +416,7 @@ a:focus-visible{outline:3px solid #A65A38;outline-offset:3px}
 <div class="reveal" style="--a:8%;--b:50%;flex:1 1 440px;display:flex"><div class="lift" style="flex:1;background:#F1E9DE;border-radius:24px;padding:32px;display:flex;flex-direction:column;gap:10px"><h3 style="margin:0;font-family:'Fraunces',serif;font-weight:700;font-size:28px">Setups</h3><p style="margin:0;font-size:17px;line-height:1.6;color:#3A2E28">Set up and managed the Meta ad account, Shopify, Razorpay and Google tools.</p></div></div>
 <div class="reveal" style="--a:16%;--b:58%;flex:1 1 440px;display:flex"><div class="lift" style="flex:1;background:#F1E9DE;border-radius:24px;padding:32px;display:flex;flex-direction:column;gap:10px"><h3 style="margin:0;font-family:'Fraunces',serif;font-weight:700;font-size:28px">Website</h3><p style="margin:0;font-size:17px;line-height:1.6;color:#3A2E28">Built Le Brownie's website around its brand positioning: content, structure, copy and imagery.</p></div></div>
 <div class="reveal" style="--a:24%;--b:66%;flex:1 1 440px;display:flex"><div class="lift" style="flex:1;background:#F1E9DE;border-radius:24px;padding:32px;display:flex;flex-direction:column;gap:10px"><h3 style="margin:0;font-family:'Fraunces',serif;font-weight:700;font-size:28px">Creative and social media</h3><p style="margin:0;font-size:17px;line-height:1.6;color:#3A2E28">Creatives end to end, from ideation and shoot to edit and launch. Managed Instagram for both brands.</p></div></div>
+<div class="reveal" style="--a:30%;--b:70%;flex:1 1 100%;display:flex"><div class="lift" style="flex:1;background:#EBD2C0;border-radius:24px;padding:32px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px 32px"><div style="flex:1 1 420px;display:flex;flex-direction:column;gap:8px"><h3 style="margin:0;font-family:'Fraunces',serif;font-weight:700;font-size:28px">Analysis &amp; performance iteration</h3><p style="margin:0;font-size:17px;line-height:1.6;color:#3A2E28">Tracked Shopify, Meta Ads Manager and social analytics to refine creatives and course-correct for sales.</p></div><div style="flex:1 1 320px;display:flex;flex-wrap:wrap;gap:8px"><span style="background:#FAF6F0;border-radius:999px;padding:8px 14px;font-size:14px;font-weight:600;color:#261C18">Hook rate</span><span style="background:#FAF6F0;border-radius:999px;padding:8px 14px;font-size:14px;font-weight:600;color:#261C18">CTR &amp; CPC</span><span style="background:#FAF6F0;border-radius:999px;padding:8px 14px;font-size:14px;font-weight:600;color:#261C18">Landing page clicks</span><span style="background:#FAF6F0;border-radius:999px;padding:8px 14px;font-size:14px;font-weight:600;color:#261C18">Audience match</span><span style="background:#FAF6F0;border-radius:999px;padding:8px 14px;font-size:14px;font-weight:600;color:#261C18">Follower patterns</span></div></div></div>
 </div>
 </section>
 
@@ -388,7 +424,7 @@ a:focus-visible{outline:3px solid #A65A38;outline-offset:3px}
 <section id="approach" class="dark" style="background:#261C18;color:#FAF6F0">
 <div style="max-width:1280px;margin:0 auto;box-sizing:border-box;padding:112px 32px;display:flex;flex-direction:column;gap:56px">
 <div class="reveal" style="display:flex;flex-direction:column;gap:16px">
-<span style="font-size:14px;font-weight:700;letter-spacing:0.14em;text-transform:uppercase;color:#E3A07C">How I work</span>
+<span data-decode style="font-size:14px;font-weight:700;letter-spacing:0.14em;text-transform:uppercase;color:#E3A07C">How I work</span>
 <h2 style="margin:0;font-family:'Fraunces',serif;font-weight:700;font-size:clamp(34px,4.6vw,60px);line-height:1.05;letter-spacing:-0.02em;max-width:900px">Five steps from audience truth to a sale.</h2>
 </div>
 <div style="display:flex;flex-wrap:wrap;gap:20px">
@@ -458,13 +494,13 @@ a:focus-visible{outline:3px solid #A65A38;outline-offset:3px}
 <section id="contact" class="dark" style="background:#261C18;color:#FAF6F0">
 <div style="max-width:1280px;margin:0 auto;box-sizing:border-box;padding:112px 32px 48px;display:flex;flex-direction:column;gap:56px">
 <div class="reveal" style="display:flex;flex-direction:column;gap:28px">
-<span style="font-size:14px;font-weight:700;letter-spacing:0.14em;text-transform:uppercase;color:#E3A07C">Let's work together</span>
+<span data-decode style="font-size:14px;font-weight:700;letter-spacing:0.14em;text-transform:uppercase;color:#E3A07C">Let's work together</span>
 <h2 style="margin:0;font-family:'Fraunces',serif;font-weight:700;font-size:clamp(48px,10vw,152px);line-height:.94;letter-spacing:-0.04em">Have a brand <span style="color:#E3A07C">to grow?</span></h2>
 <p style="margin:0;max-width:760px;font-size:20px;line-height:1.55;color:#E8DDD0">Open to creative strategy, content strategy and brand roles, and to freelance projects in creative direction, content strategy and influencer marketing.</p>
 <div style="display:flex;flex-wrap:wrap;gap:8px 40px">
 <a class="hl" href="mailto:kanishka24krk@gmail.com" style="transition:color .3s;font-family:'Fraunces',serif;font-weight:600;font-size:clamp(22px,2.8vw,36px);border-bottom:2px solid #E3A07C;min-height:44px">kanishka24krk@gmail.com</a>
 <a class="hl" href="tel:+917540015860" style="transition:color .3s;font-family:'Fraunces',serif;font-weight:600;font-size:clamp(22px,2.8vw,36px);border-bottom:2px solid #E3A07C;min-height:44px">+91 75400 15860</a>
-<a class="btn dl" href="https://raw.githubusercontent.com/umangjzx/kanishka_Resume/main/Kanishka_Resume.pdf" target="_blank" rel="noopener" style="min-height:44px;box-sizing:border-box;display:flex;align-items:center;gap:10px;padding:0 22px;border-radius:999px;background:#E3A07C;color:#261C18;font-size:15px;font-weight:700"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12"/><path d="m7 11 5 5 5-5"/><path d="M5 21h14"/></svg>Download résumé</a>
+<a class="btn dl" href="Kanishka_Resume.pdf" target="_blank" rel="noopener" style="min-height:44px;box-sizing:border-box;display:flex;align-items:center;gap:10px;padding:0 22px;border-radius:999px;background:#E3A07C;color:#261C18;font-size:15px;font-weight:700"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12"/><path d="m7 11 5 5 5-5"/><path d="M5 21h14"/></svg>Download résumé</a>
 <a class="copy" href="https://www.linkedin.com/in/kanishka-k-r-a27789368/" target="_blank" rel="noopener" style="min-height:44px;box-sizing:border-box;display:flex;align-items:center;gap:10px;padding:0 22px;border:1.5px solid #E3A07C;border-radius:999px;color:#FAF6F0;font-size:15px;font-weight:700"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5ZM3 9.75h4V21H3V9.75Zm6.5 0h3.84v1.54h.05c.54-1.01 1.84-2.08 3.79-2.08 4.05 0 4.8 2.67 4.8 6.13V21h-4v-4.9c0-1.17-.02-2.67-1.63-2.67-1.63 0-1.88 1.27-1.88 2.59V21h-4V9.75Z"/></svg>LinkedIn</a>
 <button type="button" class="copy" data-copy="kanishka24krk@gmail.com" style="cursor:pointer;min-height:44px;box-sizing:border-box;display:flex;align-items:center;gap:10px;padding:0 22px;border:1.5px solid #E3A07C;border-radius:999px;background:transparent;color:#FAF6F0;font-family:'DM Sans',system-ui,sans-serif;font-size:15px;font-weight:700"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg><span data-copy-label aria-live="polite">Copy email</span></button>
 </div>
@@ -473,7 +509,7 @@ a:focus-visible{outline:3px solid #A65A38;outline-offset:3px}
 <span>© 2026 Kanishka · Coimbatore, India</span>
 <nav style="display:flex;flex-wrap:wrap;gap:8px 28px;font-weight:500;color:#FAF6F0">
 <a href="https://www.linkedin.com/in/kanishka-k-r-a27789368/" target="_blank" rel="noopener" style="min-height:44px;display:flex;align-items:center"><span class="ul">LinkedIn</span></a>
-<a href="https://raw.githubusercontent.com/umangjzx/kanishka_Resume/main/Kanishka_Resume.pdf" target="_blank" rel="noopener" style="min-height:44px;display:flex;align-items:center"><span class="ul">Résumé (PDF)</span></a>
+<a href="Kanishka_Resume.pdf" target="_blank" rel="noopener" style="min-height:44px;display:flex;align-items:center"><span class="ul">Résumé (PDF)</span></a>
 <a href="#top" style="min-height:44px;display:flex;align-items:center"><span class="ul">Back to top</span></a>
 </nav>
 </footer>
@@ -482,7 +518,6 @@ a:focus-visible{outline:3px solid #A65A38;outline-offset:3px}
 </main>
 
 </div>
-
 <script>class DCLogic{constructor(){this.props={}}}
 class Component extends DCLogic {
   renderVals() {
@@ -575,6 +610,29 @@ class Component extends DCLogic {
       };
       btn.addEventListener('click', onCopy);
       off.push(function () { btn.removeEventListener('click', onCopy); clearTimeout(timer); });
+    }
+
+    /* interactive TACoS chart bars */
+    var bars = Array.prototype.slice.call(doc.querySelectorAll('[data-tbar]'));
+    var readout = doc.querySelector('[data-tacos-readout]');
+    if (bars.length && readout) {
+      var selectBar = function (target) {
+        bars.forEach(function (b) {
+          var active = b === target;
+          b.classList.toggle('is-active', active);
+          b.setAttribute('aria-pressed', active ? 'true' : 'false');
+        });
+        readout.textContent = target.getAttribute('data-tbar');
+      };
+      bars.forEach(function (b) {
+        var onPick = function () { selectBar(b); };
+        b.addEventListener('click', onPick);
+        b.addEventListener('mouseenter', onPick);
+        off.push(function () {
+          b.removeEventListener('click', onPick);
+          b.removeEventListener('mouseenter', onPick);
+        });
+      });
     }
   }
 
@@ -684,22 +742,52 @@ class Component extends DCLogic {
 
     var counters = Array.prototype.slice.call(doc.querySelectorAll('[data-count]'));
     var decoders = Array.prototype.slice.call(doc.querySelectorAll('[data-decode]'));
+    var hasScrollAnim = !!(win.CSS && CSS.supports && CSS.supports('animation-timeline: view()'));
+    var reveals = !hasScrollAnim ? Array.prototype.slice.call(doc.querySelectorAll('.reveal, .grow')) : [];
+
+    if (!hasScrollAnim) {
+      var prog = doc.querySelector('.prog');
+      if (prog) {
+        var pFrame = 0;
+        var updateProg = function () {
+          pFrame = 0;
+          var max = Math.max(1, doc.documentElement.scrollHeight - win.innerHeight);
+          var ratio = clamp((win.pageYOffset || doc.documentElement.scrollTop || 0) / max, 0, 1);
+          prog.style.transform = 'scaleX(' + ratio.toFixed(4) + ')';
+        };
+        var onProgScroll = function () { if (!pFrame) pFrame = requestAnimationFrame(updateProg); };
+        updateProg();
+        win.addEventListener('scroll', onProgScroll, { passive: true });
+        win.addEventListener('resize', onProgScroll);
+        off.push(function () {
+          win.removeEventListener('scroll', onProgScroll);
+          win.removeEventListener('resize', onProgScroll);
+        });
+      }
+    }
+
     if ('IntersectionObserver' in win) {
       counters.forEach(function (el) {
         el._orig = el.textContent;
         el._nums = parseNums(el._orig);
         if (el._nums.length) el.textContent = buildCount(el, 0);
       });
+      reveals.forEach(function (el) { el.classList.add('fb-wait'); });
       var io = new IntersectionObserver(function (entries) {
         entries.forEach(function (en) {
           if (!en.isIntersecting) return;
           io.unobserve(en.target);
+          if (en.target.classList.contains('fb-wait')) {
+            en.target.classList.remove('fb-wait');
+            en.target.classList.add('fb-in');
+          }
           if (en.target.hasAttribute('data-count')) countUp(en.target);
-          else decode(en.target, en.target.tagName === 'SPAN' ? 750 : 1000);
+          else if (en.target.hasAttribute('data-decode')) decode(en.target, en.target.tagName === 'SPAN' ? 750 : 1000);
         });
-      }, { rootMargin: '0px 0px -12% 0px', threshold: 0.01 });
+      }, { rootMargin: '0px 0px -10% 0px', threshold: 0.01 });
       counters.forEach(function (el) { if (el._nums.length) io.observe(el); });
       decoders.forEach(function (el) { io.observe(el); });
+      reveals.forEach(function (el) { io.observe(el); });
       off.push(function () { io.disconnect(); });
     }
 
@@ -751,6 +839,6 @@ class Component extends DCLogic {
   }
 }
 
-window.addEventListener('load',function(){new Component().componentDidMount();});</script>
+(function(){var run=function(){new Component().componentDidMount();};if(document.readyState==='loading'){document.addEventListener('DOMContentLoaded',run);}else{run();}})();</script>
 </body>
 </html>
