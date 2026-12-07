@@ -73,7 +73,6 @@ a:focus-visible{outline:3px solid #A65A38;outline-offset:3px}
 @supports (animation-timeline:view()){.reveal{animation:rise linear both;animation-timeline:view();animation-range:entry var(--a,0%) entry var(--b,40%)}.grow{animation:grow linear both;animation-timeline:view();animation-range:entry 25% entry 85%}.prog{animation:bar linear both;animation-timeline:scroll(root)}}
 @keyframes fadeonly{from{opacity:0}to{opacity:1}}
 @keyframes inkfade{0%{color:transparent;-webkit-text-stroke:1.5px var(--c);background-position:0 0;opacity:0}12%{opacity:1}82%{color:transparent;-webkit-text-stroke:1.5px var(--c);background-position:0 100%}100%{color:var(--c);-webkit-text-stroke:0 var(--c);background-position:0 100%}}
-@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.fl,.mq,.ping{animation:none!important}.rise,.reveal{animation-name:fadeonly!important}.ink{animation-name:inkfade!important}}
 </style>
 
 <div style="width:100%;display:flex;flex-direction:column;font-family:'DM Sans',system-ui,sans-serif;color:#261C18;background:#FAF6F0">
@@ -500,7 +499,7 @@ class Component extends DCLogic {
 
   siteFx() {
     var doc = document, win = window, off = this._off;
-    var reduce = !!(win.matchMedia && win.matchMedia('(prefers-reduced-motion: reduce)').matches);
+    var reduce = false; /* always animate, by request */
 
     /* sticky nav: current-section marker, hide on scroll down, show on scroll up */
     var bar = doc.querySelector('[data-navbar]');
@@ -587,7 +586,7 @@ class Component extends DCLogic {
 
   motion() {
     var doc = document, win = window, off = this._off;
-    var reduce = !!(win.matchMedia && win.matchMedia('(prefers-reduced-motion: reduce)').matches);
+    var reduce = false; /* always animate, by request */
     var now = function () { return performance.now(); };
     var rnd = function (s) { return s.charAt(Math.floor(Math.random() * s.length)); };
     var clamp = function (v, a, b) { return Math.max(a, Math.min(b, v)); };
