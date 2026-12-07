@@ -17,6 +17,7 @@ html{scroll-behavior:smooth;scroll-padding-top:76px}
 .navbar.hide{translate:0 -110%}
 .ul.on{background-size:100% 2px;color:#A65A38}
 .line.on{background:#261C18;color:#FAF6F0}
+.dl:hover{background:#FAF6F0!important}
 .copy{transition:background .3s,color .3s,border-color .3s,translate .3s}.copy:hover{background:#E3A07C;color:#261C18;border-color:#E3A07C;translate:0 -3px}
 @media (max-width:640px){[data-name]{font-size:20.5vw!important}.navin{padding:8px 16px!important}.navlinks{gap:0 14px!important;font-size:14px!important}.navlinks .btn{padding:0 14px!important;font-size:13px}}
 body{margin:0;background:#FAF6F0;font-family:'DM Sans',system-ui,sans-serif;color:#261C18;-webkit-font-smoothing:antialiased;overflow-x:hidden}
@@ -49,7 +50,7 @@ a:focus-visible{outline:3px solid #A65A38;outline-offset:3px}
 .ping{animation:ping 2s ease-out infinite}
 .grow{transform-origin:bottom}
 @supports (animation-timeline:view()){.reveal{animation:rise linear both;animation-timeline:view();animation-range:entry var(--a,0%) entry var(--b,40%)}.grow{animation:grow linear both;animation-timeline:view();animation-range:entry 25% entry 85%}.prog{animation:bar linear both;animation-timeline:scroll(root)}}
-
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
 </style>
 
 <div style="width:100%;display:flex;flex-direction:column;font-family:'DM Sans',system-ui,sans-serif;color:#261C18;background:#FAF6F0">
@@ -440,13 +441,16 @@ a:focus-visible{outline:3px solid #A65A38;outline-offset:3px}
 <div style="display:flex;flex-wrap:wrap;gap:8px 40px">
 <a class="hl" href="mailto:kanishka24krk@gmail.com" style="transition:color .3s;font-family:'Fraunces',serif;font-weight:600;font-size:clamp(22px,2.8vw,36px);border-bottom:2px solid #E3A07C;min-height:44px">kanishka24krk@gmail.com</a>
 <a class="hl" href="tel:+917540015860" style="transition:color .3s;font-family:'Fraunces',serif;font-weight:600;font-size:clamp(22px,2.8vw,36px);border-bottom:2px solid #E3A07C;min-height:44px">+91 75400 15860</a>
+<a class="btn dl" href="https://github.com/umangjzx/kanishka_Resume/raw/main/Kanishka_Resume.pdf" target="_blank" rel="noopener" style="min-height:44px;box-sizing:border-box;display:flex;align-items:center;gap:10px;padding:0 22px;border-radius:999px;background:#E3A07C;color:#261C18;font-size:15px;font-weight:700"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12"/><path d="m7 11 5 5 5-5"/><path d="M5 21h14"/></svg>Download résumé</a>
+<a class="copy" href="https://www.linkedin.com/in/kanishka-k-r-a27789368/" target="_blank" rel="noopener" style="min-height:44px;box-sizing:border-box;display:flex;align-items:center;gap:10px;padding:0 22px;border:1.5px solid #E3A07C;border-radius:999px;color:#FAF6F0;font-size:15px;font-weight:700"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5ZM3 9.75h4V21H3V9.75Zm6.5 0h3.84v1.54h.05c.54-1.01 1.84-2.08 3.79-2.08 4.05 0 4.8 2.67 4.8 6.13V21h-4v-4.9c0-1.17-.02-2.67-1.63-2.67-1.63 0-1.88 1.27-1.88 2.59V21h-4V9.75Z"/></svg>LinkedIn</a>
 <button type="button" class="copy" data-copy="kanishka24krk@gmail.com" style="cursor:pointer;min-height:44px;box-sizing:border-box;display:flex;align-items:center;gap:10px;padding:0 22px;border:1.5px solid #E3A07C;border-radius:999px;background:transparent;color:#FAF6F0;font-family:'DM Sans',system-ui,sans-serif;font-size:15px;font-weight:700"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg><span data-copy-label aria-live="polite">Copy email</span></button>
 </div>
 </div>
 <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:16px 32px;border-top:1px solid #5A463B;padding-top:32px;font-size:15px;color:#D9CBBB">
 <span>© 2026 Kanishka · Coimbatore, India</span>
 <nav style="display:flex;flex-wrap:wrap;gap:8px 28px;font-weight:500;color:#FAF6F0">
-<a href="https://www.linkedin.com/in/kanishka-k-r-a27789368" style="min-height:44px;display:flex;align-items:center"><span class="ul">LinkedIn</span></a>
+<a href="https://www.linkedin.com/in/kanishka-k-r-a27789368/" target="_blank" rel="noopener" style="min-height:44px;display:flex;align-items:center"><span class="ul">LinkedIn</span></a>
+<a href="https://github.com/umangjzx/kanishka_Resume/raw/main/Kanishka_Resume.pdf" target="_blank" rel="noopener" style="min-height:44px;display:flex;align-items:center"><span class="ul">Résumé (PDF)</span></a>
 <a href="#top" style="min-height:44px;display:flex;align-items:center"><span class="ul">Back to top</span></a>
 </nav>
 </div>
@@ -471,7 +475,7 @@ class Component extends DCLogic {
 
   siteFx() {
     var doc = document, win = window, off = this._off;
-    var reduce = !!(false);
+    var reduce = !!(win.matchMedia && win.matchMedia('(prefers-reduced-motion: reduce)').matches);
 
     /* sticky nav: current-section marker, hide on scroll down, show on scroll up */
     var bar = doc.querySelector('[data-navbar]');
@@ -558,7 +562,7 @@ class Component extends DCLogic {
 
   motion() {
     var doc = document, win = window, off = this._off;
-    if (false) return;
+    if (win.matchMedia && win.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
     var now = function () { return performance.now(); };
     var rnd = function (s) { return s.charAt(Math.floor(Math.random() * s.length)); };
     var clamp = function (v, a, b) { return Math.max(a, Math.min(b, v)); };
