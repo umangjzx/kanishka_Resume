@@ -1,0 +1,728 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Kanishka – Portfolio</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+</head>
+<body>
+
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Fraunces:opsz,wght@9..144,600;9..144,700&display=swap" rel="stylesheet">
+<style>
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+.navbar{transition:translate .35s cubic-bezier(.2,.7,.2,1),background .3s,box-shadow .3s}
+.navbar.sc{background:rgba(250,246,240,.9);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);box-shadow:0 1px 0 rgba(38,28,24,.1)}
+.navbar.hide{translate:0 -110%}
+.ul.on{background-size:100% 2px;color:#A65A38}
+.line.on{background:#261C18;color:#FAF6F0}
+.copy{transition:background .3s,color .3s,border-color .3s,translate .3s}.copy:hover{background:#E3A07C;color:#261C18;border-color:#E3A07C;translate:0 -3px}
+@media (max-width:640px){[data-name]{font-size:20.5vw!important}.navin{padding:8px 16px!important}.navlinks{gap:0 14px!important;font-size:14px!important}.navlinks .btn{padding:0 14px!important;font-size:13px}}
+body{margin:0;background:#FAF6F0;font-family:'DM Sans',system-ui,sans-serif;color:#261C18;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+::selection{background:#A65A38;color:#fff}
+a{color:inherit;text-decoration:none}
+a:focus-visible{outline:3px solid #A65A38;outline-offset:3px}
+.ul{background:linear-gradient(currentColor,currentColor) left bottom/0 2px no-repeat;transition:background-size .4s cubic-bezier(.2,.7,.2,1),color .3s;padding-bottom:3px}
+.ul:hover{background-size:100% 2px;color:#A65A38}
+.dark .ul:hover,.dark a.hl:hover{color:#E3A07C}
+.btn{transition:translate .3s,background .3s,color .3s,box-shadow .3s}
+.btn:hover{translate:0 -3px;box-shadow:0 14px 26px -14px rgba(38,28,24,.55)}
+.btn svg{transition:transform .3s}.btn:hover svg{transform:translateX(5px)}
+.fill:hover{background:#A65A38}.line:hover{background:#261C18;color:#FAF6F0}
+.lift{transition:translate .4s cubic-bezier(.2,.7,.2,1),background .4s}.lift:hover{translate:0 -6px}
+.panel svg{transition:transform .8s cubic-bezier(.2,.7,.2,1)}.panel:hover svg{transform:scale(1.07)}
+.step{transition:background .3s,color .3s}.step:hover{background:#261C18!important;color:#FAF6F0!important}
+@keyframes rise{from{opacity:0;transform:translateY(36px)}to{opacity:1;transform:none}}
+@keyframes fl{0%,100%{transform:translateY(0) rotate(0)}50%{transform:translateY(-12px) rotate(1.6deg)}}
+@keyframes mq{to{transform:translateX(-50%)}}
+@keyframes ping{from{transform:scale(1);opacity:.55}to{transform:scale(2.8);opacity:0}}
+@keyframes bar{to{transform:scaleX(1)}}
+@keyframes grow{from{transform:scaleY(0)}to{transform:scaleY(1)}}
+@keyframes ltr{from{opacity:0;transform:translateY(60%) rotate(4deg)}to{opacity:1;transform:none}}
+.rise{animation:rise .95s cubic-bezier(.2,.7,.2,1) both;animation-delay:var(--d,0s)}
+.ltr{display:inline-block;animation:ltr 1s cubic-bezier(.2,.7,.2,1) both;animation-delay:var(--d,0s)}
+@keyframes inkfill{0%{color:transparent;-webkit-text-stroke:1.5px var(--c);background-position:0 0;opacity:0;transform:translateY(10%)}12%{opacity:1;transform:none}82%{color:transparent;-webkit-text-stroke:1.5px var(--c);background-position:0 100%}100%{color:var(--c);-webkit-text-stroke:0 var(--c);background-position:0 100%}}
+.ink{display:inline-block;color:var(--c);background:linear-gradient(to top,var(--c) 50%,transparent 50%) 0 0/100% 200% no-repeat;-webkit-background-clip:text;background-clip:text;animation:inkfill 1.4s cubic-bezier(.45,0,.2,1) both;animation-delay:var(--d,0s)}
+.fl{animation:fl 7s ease-in-out infinite}
+.mq{animation:mq 36s linear infinite}.mqw:hover .mq{animation-play-state:paused}
+.ping{animation:ping 2s ease-out infinite}
+.grow{transform-origin:bottom}
+@supports (animation-timeline:view()){.reveal{animation:rise linear both;animation-timeline:view();animation-range:entry var(--a,0%) entry var(--b,40%)}.grow{animation:grow linear both;animation-timeline:view();animation-range:entry 25% entry 85%}.prog{animation:bar linear both;animation-timeline:scroll(root)}}
+
+</style>
+
+<div style="width:100%;display:flex;flex-direction:column;font-family:'DM Sans',system-ui,sans-serif;color:#261C18;background:#FAF6F0">
+<div class="prog" style="position:fixed;top:0;left:0;right:0;height:3px;background:#A65A38;transform:scaleX(0);transform-origin:left;z-index:101"></div>
+<svg aria-hidden="true" style="position:fixed;top:0;left:0;width:100%;height:100%;pointer-events:none;z-index:100;opacity:.06;mix-blend-mode:multiply"><filter id="grain"><feTurbulence type="fractalNoise" baseFrequency=".8" numOctaves="2" stitchTiles="stitch"/></filter><rect width="100%" height="100%" filter="url(#grain)"/></svg>
+
+<!-- NAV -->
+<header class="navbar" data-navbar style="position:sticky;top:0;z-index:90;width:100%">
+<div class="navin" style="max-width:1280px;width:100%;box-sizing:border-box;margin:0 auto;padding:18px 32px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px 16px">
+<a href="#top" style="font-family:'Fraunces',serif;font-weight:700;font-size:24px;letter-spacing:-0.01em;min-height:44px;display:flex;align-items:center">K.</a>
+<nav class="navlinks" aria-label="Primary" style="display:flex;flex-wrap:wrap;align-items:center;gap:8px 30px;font-size:15px;font-weight:500">
+<a href="#work" data-navlink="work" style="min-height:44px;display:flex;align-items:center"><span class="ul">Work</span></a>
+<a href="#approach" data-navlink="approach" style="min-height:44px;display:flex;align-items:center"><span class="ul">Approach</span></a>
+<a href="#about" data-navlink="about" style="min-height:44px;display:flex;align-items:center"><span class="ul">About</span></a>
+<a class="btn line" href="#contact" data-navlink="contact" style="min-height:44px;box-sizing:border-box;display:flex;align-items:center;padding:0 22px;border:1.5px solid #261C18;border-radius:999px">Get in touch</a>
+</nav>
+</div>
+</header>
+
+<!-- HERO -->
+<section id="top" style="max-width:1280px;width:100%;box-sizing:border-box;margin:0 auto;padding:32px 32px 88px;display:flex;flex-direction:column;gap:40px">
+<div class="rise" style="--d:.1s;display:flex;flex-wrap:wrap;align-items:center;gap:10px 18px;font-size:14px;font-weight:700;letter-spacing:0.12em;text-transform:uppercase">
+<span style="display:flex;align-items:center;gap:12px;background:#F1E9DE;border-radius:999px;padding:9px 18px 9px 16px;color:#261C18"><span style="position:relative;display:inline-block;width:10px;height:10px"><span class="ping" style="position:absolute;top:0;left:0;right:0;bottom:0;border-radius:50%;background:#2E8B57"></span><span style="position:absolute;top:0;left:0;right:0;bottom:0;border-radius:50%;background:#2E8B57"></span></span>Open to roles and freelance</span>
+<span style="color:#7A3F22">Portfolio · 2026</span>
+<span style="color:#5E524B;font-weight:500">Coimbatore, India</span>
+</div>
+<h1 data-name aria-label="Kanishka" style="margin:0;font-family:'Fraunces',serif;font-weight:700;font-size:clamp(56px,18.4vw,290px);line-height:.86;letter-spacing:-0.045em;color:#261C18;white-space:nowrap"><span aria-hidden="true" class="ink" style="--d:0.15s;--c:#261C18">K</span><span aria-hidden="true" class="ink" style="--d:0.27s;--c:#261C18">a</span><span aria-hidden="true" class="ink" style="--d:0.39s;--c:#261C18">n</span><span aria-hidden="true" class="ink" style="--d:0.51s;--c:#261C18">i</span><span aria-hidden="true" class="ink" style="--d:0.63s;--c:#261C18">s</span><span aria-hidden="true" class="ink" style="--d:0.75s;--c:#261C18">h</span><span aria-hidden="true" class="ink" style="--d:0.87s;--c:#261C18">k</span><span aria-hidden="true" class="ink" style="--d:0.99s;--c:#A65A38">a</span><span aria-hidden="true" class="ink" style="--d:1.11s;--c:#A65A38">.</span></h1>
+<div style="display:flex;flex-wrap:wrap;align-items:center;gap:56px 48px;margin-top:8px">
+<div style="flex:1 1 520px;display:flex;flex-direction:column;gap:28px">
+<p class="rise" style="--d:.8s;margin:0;font-family:'Fraunces',serif;font-weight:700;font-size:clamp(32px,4vw,56px);line-height:1.05;letter-spacing:-0.02em">Audience first, <span style="color:#A65A38">sales as the outcome.</span></p>
+<div class="rise" style="--d:.9s;display:flex;flex-direction:column;gap:12px;max-width:600px">
+<p style="margin:0;font-family:'Fraunces',serif;font-weight:600;font-size:22px;line-height:1.25">Associate Brand Manager – Content</p>
+<p style="margin:0;font-size:18px;line-height:1.6;color:#4A3F39">End-to-end brand and content ownership across two D2C brands: audience insight, campaign ideation, creative direction and shoot production, creator marketing, and research-led ads and social.</p>
+</div>
+<div class="rise" style="--d:1s;display:flex;flex-wrap:wrap;gap:16px">
+<a class="btn fill" href="#work" style="min-height:56px;box-sizing:border-box;display:flex;align-items:center;padding:0 30px;background:#261C18;color:#FAF6F0;border-radius:999px;font-weight:700;font-size:16px">View case studies<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="margin-left:10px"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+<a class="btn line" href="mailto:kanishka24krk@gmail.com" style="min-height:56px;box-sizing:border-box;display:flex;align-items:center;padding:0 30px;border:1.5px solid #261C18;border-radius:999px;font-weight:700;font-size:16px">Say hello</a>
+</div>
+</div>
+
+<div role="img" aria-label="Collage of illustrated tiles: a baby bodysuit, a brownie tray, a 5.4 ROAS tile, a 3.2x revenue tile and a gift box" style="flex:1 1 340px;max-width:440px;width:100%;margin:0 auto;position:relative;aspect-ratio:440/520">
+<div class="rise" style="--d:1s;position:absolute;left:0;top:8%;width:54%;height:58%"><div class="fl" style="height:100%;background:#EBD2C0;border-radius:28px;overflow:hidden">
+<svg viewBox="0 0 200 240" style="width:100%;height:100%" aria-hidden="true"><circle cx="100" cy="124" r="86" fill="#F4E2D3"/><g transform="translate(-50 -58)"><path d="M104 104 L128 98 Q150 124 172 98 L196 104 L236 146 L214 176 L196 160 L196 272 Q196 296 172 298 L160 298 Q152 298 150 284 Q148 298 140 298 L128 298 Q104 296 104 272 L104 160 L86 176 L64 146 Z" fill="#FAF6F0" stroke="#261C18" stroke-width="2.5" stroke-linejoin="round"/><path d="M128 98 Q150 124 172 98" fill="none" stroke="#A65A38" stroke-width="5" stroke-linecap="round"/><path d="M150 252 C128 234 134 212 148 217 Q150 219 150 222 Q150 219 152 217 C166 212 172 234 150 252Z" fill="#A65A38"/><g fill="#A65A38"><circle cx="134" cy="268" r="3.5"/><circle cx="150" cy="268" r="3.5"/><circle cx="166" cy="268" r="3.5"/></g></g></svg>
+</div></div>
+<div class="rise" style="--d:1.1s;position:absolute;left:58%;top:0;width:42%;height:34%"><div class="fl" style="height:100%;background:#F0D2A8;border-radius:24px;overflow:hidden;animation-duration:8.5s;animation-delay:-3s">
+<svg viewBox="0 0 180 170" preserveAspectRatio="xMidYMid slice" style="width:100%;height:100%" aria-hidden="true"><rect x="14" y="14" width="152" height="142" rx="12" fill="#E8B4B8"/><g><rect x="22" y="22" width="44" height="40" rx="6" fill="#4A2A1E"/><rect x="68" y="22" width="44" height="40" rx="6" fill="#D9A86C"/><rect x="114" y="22" width="44" height="40" rx="6" fill="#B8503C"/><rect x="22" y="66" width="44" height="40" rx="6" fill="#8FA878"/><rect x="68" y="66" width="44" height="40" rx="6" fill="#6B3B28"/><rect x="114" y="66" width="44" height="40" rx="6" fill="#E6A0A0"/><rect x="22" y="110" width="44" height="40" rx="6" fill="#C98B5B"/><rect x="68" y="110" width="44" height="40" rx="6" fill="#3A2018"/><rect x="114" y="110" width="44" height="40" rx="6" fill="#E0A24F"/></g></svg>
+</div></div>
+<div class="rise" style="--d:1.2s;position:absolute;left:58%;top:38%;width:42%;height:36%"><div class="fl" style="height:100%;box-sizing:border-box;background:#A65A38;border-radius:24px;padding:16px;display:flex;flex-direction:column;justify-content:center;gap:4px;animation-duration:7.5s;animation-delay:-1.5s">
+<span style="font-family:'Fraunces',serif;font-weight:700;font-size:clamp(34px,4vw,48px);line-height:1;color:#FAF6F0">5.4x</span><span style="font-size:13px;font-weight:500;color:#FAF6F0">ROAS · Le Brownie Diwali</span>
+</div></div>
+<div class="rise" style="--d:1.3s;position:absolute;left:6%;top:70%;width:52%;height:28%"><div class="fl" style="height:100%;box-sizing:border-box;background:#261C18;border-radius:24px;padding:16px 20px;display:flex;flex-direction:column;justify-content:center;gap:4px;animation-duration:9s;animation-delay:-5s">
+<span style="font-family:'Fraunces',serif;font-weight:700;font-size:clamp(34px,4vw,48px);line-height:1;color:#E3A07C">3.2x</span><span style="font-size:13px;font-weight:500;color:#E8DDD0">Tiny Dreams revenue, Jun–Aug</span>
+</div></div>
+<div class="rise" style="--d:1.4s;position:absolute;left:66%;top:78%;width:26%;aspect-ratio:1"><div class="fl" style="height:100%;background:#F2DCC0;border-radius:50%;overflow:hidden;animation-duration:6.5s;animation-delay:-2s">
+<svg viewBox="0 0 100 100" style="width:100%;height:100%" aria-hidden="true"><rect x="26" y="50" width="48" height="34" rx="3" fill="#A65A38"/><rect x="22" y="40" width="56" height="14" rx="3" fill="#8C4A2D"/><rect x="46" y="40" width="8" height="44" fill="#FAF6F0"/><g fill="#FAF6F0"><ellipse cx="40" cy="35" rx="10" ry="6" transform="rotate(-22 40 35)"/><ellipse cx="60" cy="35" rx="10" ry="6" transform="rotate(22 60 35)"/></g></svg>
+</div></div>
+</div>
+</div>
+</section>
+
+<!-- TICKER -->
+<section class="mqw" aria-hidden="true" style="border-top:1.5px solid #261C18;border-bottom:1.5px solid #261C18;overflow:hidden;background:#F1E9DE">
+<div class="mq" style="display:flex;width:max-content">
+<div style="display:flex;flex-shrink:0;align-items:center;gap:48px;padding:22px 48px 22px 0;font-family:'Fraunces',serif;font-weight:600;font-size:34px;white-space:nowrap">
+<span>Creative strategy</span><span style="width:12px;height:12px;border-radius:50%;background:#A65A38"></span><span>Shoot direction</span><span style="width:12px;height:12px;border-radius:50%;background:#A65A38"></span><span>Influencer marketing</span><span style="width:12px;height:12px;border-radius:50%;background:#A65A38"></span><span>Brand management</span><span style="width:12px;height:12px;border-radius:50%;background:#A65A38"></span><span>Research-led ads</span><span style="width:12px;height:12px;border-radius:50%;background:#A65A38"></span>
+</div>
+<div style="display:flex;flex-shrink:0;align-items:center;gap:48px;padding:22px 48px 22px 0;font-family:'Fraunces',serif;font-weight:600;font-size:34px;white-space:nowrap">
+<span>Creative strategy</span><span style="width:12px;height:12px;border-radius:50%;background:#A65A38"></span><span>Shoot direction</span><span style="width:12px;height:12px;border-radius:50%;background:#A65A38"></span><span>Influencer marketing</span><span style="width:12px;height:12px;border-radius:50%;background:#A65A38"></span><span>Brand management</span><span style="width:12px;height:12px;border-radius:50%;background:#A65A38"></span><span>Research-led ads</span><span style="width:12px;height:12px;border-radius:50%;background:#A65A38"></span>
+</div>
+</div>
+</section>
+
+<!-- RESULTS STRIP -->
+<section class="dark" style="background:#261C18;color:#FAF6F0">
+<div style="max-width:1280px;margin:0 auto;box-sizing:border-box;padding:64px 32px;display:flex;flex-wrap:wrap;gap:36px 24px">
+<div class="reveal" style="--a:0%;--b:40%;flex:1 1 220px;display:flex;flex-direction:column;gap:8px"><span style="font-family:'Fraunces',serif;font-weight:700;font-size:46px;line-height:1;color:#E3A07C" data-count>3.2x</span><span style="font-size:16px;line-height:1.45;color:#E8DDD0">Tiny Dreams revenue growth, Jun–Aug 2026</span></div>
+<div class="reveal" style="--a:8%;--b:48%;flex:1 1 220px;display:flex;flex-direction:column;gap:8px"><span style="font-family:'Fraunces',serif;font-weight:700;font-size:46px;line-height:1;color:#E3A07C" data-count data-down>109% → 49%</span><span style="font-size:16px;line-height:1.45;color:#E8DDD0">TACoS, as ad spend stopped outrunning revenue</span></div>
+<div class="reveal" style="--a:16%;--b:56%;flex:1 1 220px;display:flex;flex-direction:column;gap:8px"><span style="font-family:'Fraunces',serif;font-weight:700;font-size:46px;line-height:1;color:#E3A07C" data-count>5.4 ROAS</span><span style="font-size:16px;line-height:1.45;color:#E8DDD0">Le Brownie Diwali on Meta: ₹3.9L revenue on ₹70K spend</span></div>
+<div class="reveal" style="--a:24%;--b:64%;flex:1 1 220px;display:flex;flex-direction:column;gap:8px"><span style="font-family:'Fraunces',serif;font-weight:700;font-size:46px;line-height:1;color:#E3A07C" data-count>35+</span><span style="font-size:16px;line-height:1.45;color:#E8DDD0">Creators worked with through barter collaborations</span></div>
+</div>
+</section>
+
+<!-- WORK INTRO -->
+<section id="work" style="max-width:1280px;width:100%;box-sizing:border-box;margin:0 auto;padding:112px 32px 64px;display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:20px 48px">
+<div class="reveal" style="display:flex;flex-direction:column;gap:16px">
+<span style="font-size:14px;font-weight:700;letter-spacing:0.14em;text-transform:uppercase;color:#7A3F22">Selected work</span>
+<h2 style="margin:0;font-family:'Fraunces',serif;font-weight:700;font-size:clamp(40px,6vw,88px);letter-spacing:-0.03em;line-height:.98">Three stories,<br>one outcome.</h2>
+</div>
+<p class="reveal" style="--a:8%;--b:48%;margin:0;max-width:420px;font-size:18px;line-height:1.6;color:#4A3F39">Each began with an audience, ended with sales, and had a creative idea in between. Read them in order, or jump to the one you need.</p>
+</section>
+
+<!-- CASE 01 · TINY DREAMS -->
+<div data-stack>
+<section data-card style="background:#EBD2C0;border-radius:40px 40px 0 0;position:relative">
+<div style="max-width:1280px;margin:0 auto;box-sizing:border-box;padding:104px 32px;display:flex;flex-direction:column;gap:64px">
+<div class="reveal" style="display:flex;flex-wrap:wrap;align-items:flex-end;gap:16px 40px">
+<span aria-hidden="true" style="font-family:'Fraunces',serif;font-weight:700;font-size:clamp(88px,13vw,196px);line-height:.8;letter-spacing:-0.05em;color:#A65A38">01</span>
+<div style="flex:1 1 360px;display:flex;flex-direction:column;gap:14px">
+<span style="font-size:14px;font-weight:700;letter-spacing:0.14em;text-transform:uppercase;color:#7A3F22">Case study · Tiny Dreams · D2C babywear</span>
+<h3 style="margin:0;font-family:'Fraunces',serif;font-weight:700;font-size:clamp(34px,4.6vw,64px);line-height:1.04;letter-spacing:-0.025em">A D2C babywear brand with zero sales</h3>
+</div>
+</div>
+<div style="display:flex;flex-wrap:wrap;gap:36px 40px">
+<div class="reveal" style="--a:0%;--b:40%;flex:1 1 260px;display:flex;flex-direction:column;gap:10px;border-top:2px solid #261C18;padding-top:20px"><h4 style="margin:0;font-family:'Fraunces',serif;font-weight:700;font-size:22px">The problem</h4><p style="margin:0;font-size:17px;line-height:1.6;color:#3A2E28">No brand presence, no content system and no ads were running when I joined in January 2026. There were zero sales.</p></div>
+<div class="reveal" style="--a:8%;--b:48%;flex:1 1 260px;display:flex;flex-direction:column;gap:10px;border-top:2px solid #261C18;padding-top:20px"><h4 style="margin:0;font-family:'Fraunces',serif;font-weight:700;font-size:22px">My role</h4><p style="margin:0;font-size:17px;line-height:1.6;color:#3A2E28">Owned creative strategy, ad angles, creative direction, Instagram and creators, and coordinated with the agency running the ads.</p></div>
+<div class="reveal" style="--a:16%;--b:56%;flex:1 1 260px;display:flex;flex-direction:column;gap:10px;border-top:2px solid #261C18;padding-top:20px"><h4 style="margin:0;font-family:'Fraunces',serif;font-weight:700;font-size:22px">The insight</h4><p style="margin:0;font-size:17px;line-height:1.6;color:#3A2E28">From competitor ads, reviews and positioning, gifting emerged as the top performer: baby showers and family gifting, scaled through variations for the right audience.</p></div>
+</div>
+
+<div style="display:flex;flex-wrap:wrap;gap:24px">
+<div class="reveal" style="--a:0%;--b:45%;flex:1.3 1 460px;display:flex"><div style="flex:1;box-sizing:border-box;background:#FAF6F0;border-radius:28px;padding:36px;display:flex;flex-direction:column;gap:22px">
+<div style="display:flex;flex-direction:column;gap:6px"><h4 style="margin:0;font-family:'Fraunces',serif;font-weight:700;font-size:26px">TACoS by month, 2026</h4><p style="margin:0;font-size:14px;color:#5E524B">Lower is better. TACoS = ad spend ÷ total revenue.</p></div>
+<div role="img" aria-label="Bar chart of TACoS by month: June 109 percent, July 48, August 49, September 81, October 85" style="display:flex;align-items:flex-end;gap:14px;height:270px;border-bottom:2px solid #261C18">
+<div style="flex:1;height:100%;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;gap:8px"><span style="font-weight:700;font-size:15px" data-count>109%</span><div class="grow" style="width:100%;height:220px;background:#D6C3B0;border-radius:10px 10px 0 0"></div></div>
+<div style="flex:1;height:100%;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;gap:8px"><span style="font-weight:700;font-size:15px" data-count>48%</span><div class="grow" style="width:100%;height:97px;background:#A65A38;border-radius:10px 10px 0 0"></div></div>
+<div style="flex:1;height:100%;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;gap:8px"><span style="font-weight:700;font-size:15px" data-count>49%</span><div class="grow" style="width:100%;height:99px;background:#A65A38;border-radius:10px 10px 0 0"></div></div>
+<div style="flex:1;height:100%;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;gap:8px"><span style="font-weight:700;font-size:15px" data-count>81%</span><div class="grow" style="width:100%;height:164px;background:#D6C3B0;border-radius:10px 10px 0 0"></div></div>
+<div style="flex:1;height:100%;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;gap:8px"><span style="font-weight:700;font-size:15px" data-count>85%</span><div class="grow" style="width:100%;height:172px;background:#D6C3B0;border-radius:10px 10px 0 0"></div></div>
+</div>
+<div style="display:flex;gap:14px;font-size:15px;font-weight:700;text-align:center"><span style="flex:1">Jun</span><span style="flex:1">Jul</span><span style="flex:1">Aug</span><span style="flex:1">Sep</span><span style="flex:1">Oct</span></div>
+<p style="margin:0;font-size:15px;line-height:1.55;color:#4A3F39">First sale in April. July revenue grew 112% while ad spend fell 6%. In August, ad spend scaled 53% with TACoS holding steady.</p>
+</div></div>
+<div class="reveal" style="--a:10%;--b:55%;flex:1 1 220px;display:flex"><div class="panel" style="flex:1;min-height:440px;position:relative;overflow:hidden;background:#E3C7B5;border-radius:28px">
+<svg viewBox="0 0 300 480" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Illustration of a baby bodysuit pegged to a washing line, with a reel play button" style="position:absolute;top:0;left:0;width:100%;height:100%">
+<circle cx="150" cy="210" r="128" fill="#F4E2D3"/>
+<path d="M-10 70 Q150 110 310 70" fill="none" stroke="#261C18" stroke-width="2"/>
+<path d="M104 104 L128 98 Q150 124 172 98 L196 104 L236 146 L214 176 L196 160 L196 272 Q196 296 172 298 L160 298 Q152 298 150 284 Q148 298 140 298 L128 298 Q104 296 104 272 L104 160 L86 176 L64 146 Z" fill="#FAF6F0" stroke="#261C18" stroke-width="2.5" stroke-linejoin="round"/>
+<path d="M128 98 Q150 124 172 98" fill="none" stroke="#A65A38" stroke-width="5" stroke-linecap="round"/>
+<rect x="107" y="82" width="10" height="26" rx="3" fill="#A65A38"/><rect x="183" y="82" width="10" height="26" rx="3" fill="#A65A38"/>
+<path d="M150 252 C128 234 134 212 148 217 Q150 219 150 222 Q150 219 152 217 C166 212 172 234 150 252Z" fill="#A65A38"/>
+<g fill="#A65A38"><circle cx="134" cy="268" r="3.5"/><circle cx="150" cy="268" r="3.5"/><circle cx="166" cy="268" r="3.5"/></g>
+<g fill="#9DB58C"><ellipse cx="40" cy="330" rx="8" ry="30" transform="rotate(-28 40 330)"/><ellipse cx="62" cy="344" rx="7" ry="26" transform="rotate(10 62 344)"/><ellipse cx="262" cy="326" rx="8" ry="30" transform="rotate(28 262 326)"/></g>
+<circle cx="150" cy="352" r="27" fill="#261C18" opacity=".88"/><path d="M142 338 L142 366 L168 352Z" fill="#FAF6F0"/>
+<rect x="30" y="402" width="240" height="5" rx="2.5" fill="#261C18" opacity=".18"/><rect x="30" y="402" width="104" height="5" rx="2.5" fill="#A65A38"/>
+</svg>
+<span style="position:absolute;left:20px;bottom:20px;background:#FAF6F0;color:#261C18;font-size:13px;font-weight:500;border-radius:999px;padding:6px 14px">Reel concept</span>
+</div></div>
+<div class="reveal" style="--a:16%;--b:60%;flex:1 1 220px;display:flex"><div class="panel" style="flex:1;min-height:440px;position:relative;overflow:hidden;background:#F0D9C8;border-radius:28px">
+<svg viewBox="0 0 300 480" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Illustration of a ribboned gift box, the gifting angle" style="position:absolute;top:0;left:0;width:100%;height:100%">
+<circle cx="150" cy="226" r="124" fill="#F7E8DC"/>
+<ellipse cx="150" cy="372" rx="98" ry="10" fill="#261C18" opacity=".14"/>
+<rect x="64" y="238" width="172" height="130" rx="6" fill="#A65A38"/>
+<rect x="54" y="204" width="192" height="44" rx="6" fill="#8C4A2D"/>
+<rect x="138" y="204" width="24" height="164" fill="#FAF6F0"/>
+<g fill="#FAF6F0"><ellipse cx="116" cy="190" rx="30" ry="16" transform="rotate(-22 116 190)"/><ellipse cx="184" cy="190" rx="30" ry="16" transform="rotate(22 184 190)"/></g>
+<circle cx="150" cy="198" r="10" fill="#FAF6F0" stroke="#F0D9C8" stroke-width="2"/>
+<path d="M236 96 l5 14 14 5 -14 5 -5 14 -5 -14 -14 -5 14 -5z" fill="#A65A38"/>
+<path d="M62 128 l3.5 10 10 3.5 -10 3.5 -3.5 10 -3.5 -10 -10 -3.5 10 -3.5z" fill="#A65A38"/>
+<path d="M248 300 l3 8 8 3 -8 3 -3 8 -3 -8 -8 -3 8 -3z" fill="#A65A38"/>
+<g transform="rotate(12 262 260)"><rect x="240" y="244" width="44" height="30" rx="4" fill="#FAF6F0"/><circle cx="248" cy="252" r="3" fill="#E3C7B5"/><path d="M252 264 h22" stroke="#A65A38" stroke-width="3" stroke-linecap="round"/></g>
+<g fill="#9DB58C"><ellipse cx="44" cy="360" rx="7" ry="26" transform="rotate(-24 44 360)"/><ellipse cx="62" cy="372" rx="6" ry="22" transform="rotate(12 62 372)"/></g>
+</svg>
+<span style="position:absolute;left:20px;bottom:20px;background:#FAF6F0;color:#261C18;font-size:13px;font-weight:500;border-radius:999px;padding:6px 14px">Gifting angle</span>
+</div></div>
+</div>
+
+<div class="reveal" style="display:flex;flex-wrap:wrap;gap:32px 56px">
+<div style="flex:1 1 240px;display:flex;flex-direction:column;gap:8px"><h4 style="margin:0;font-family:'Fraunces',serif;font-weight:700;font-size:30px;line-height:1.1">Every parent worry, answered in the product.</h4><p style="margin:0;font-size:16px;line-height:1.55;color:#3A2E28">Research into reviews turned objections into angles.</p></div>
+<div style="flex:2 1 460px;display:flex;flex-direction:column">
+<div style="display:flex;flex-wrap:wrap;gap:4px 16px;padding:14px 0;border-top:1px solid rgba(38,28,24,.25)"><span style="flex:1 1 200px;font-weight:700">Velcro wakes baby</span><span style="flex:1 1 160px;color:#3A2E28">→ Snaps</span></div>
+<div style="display:flex;flex-wrap:wrap;gap:4px 16px;padding:14px 0;border-top:1px solid rgba(38,28,24,.25)"><span style="flex:1 1 200px;font-weight:700">Over-the-head changing</span><span style="flex:1 1 160px;color:#3A2E28">→ Snap-front</span></div>
+<div style="display:flex;flex-wrap:wrap;gap:4px 16px;padding:14px 0;border-top:1px solid rgba(38,28,24,.25)"><span style="flex:1 1 200px;font-weight:700">Too many changes a day</span><span style="flex:1 1 160px;color:#3A2E28">→ 18-piece set</span></div>
+<div style="display:flex;flex-wrap:wrap;gap:4px 16px;padding:14px 0;border-top:1px solid rgba(38,28,24,.25)"><span style="flex:1 1 200px;font-weight:700">Safety worries</span><span style="flex:1 1 160px;color:#3A2E28">→ US safety standards, no needles</span></div>
+<div style="display:flex;flex-wrap:wrap;gap:4px 16px;padding:14px 0;border-top:1px solid rgba(38,28,24,.25)"><span style="flex:1 1 200px;font-weight:700">Size anxiety</span><span style="flex:1 1 160px;color:#3A2E28">→ Weight-based sizing</span></div>
+<div style="display:flex;flex-wrap:wrap;gap:4px 16px;padding:14px 0;border-top:1px solid rgba(38,28,24,.25);border-bottom:1px solid rgba(38,28,24,.25)"><span style="flex:1 1 200px;font-weight:700">Chills, overheating, rashes</span><span style="flex:1 1 160px;color:#3A2E28">→ Bamboo cotton</span></div>
+</div>
+</div>
+</div>
+</section>
+
+<!-- CASE 02 · LE BROWNIE -->
+<section data-card style="background:#F0D2A8;border-radius:40px 40px 0 0;position:relative;margin-top:-40px">
+<div style="max-width:1280px;margin:0 auto;box-sizing:border-box;padding:104px 32px;display:flex;flex-direction:column;gap:64px">
+<div class="reveal" style="display:flex;flex-wrap:wrap;align-items:flex-end;gap:16px 40px">
+<span aria-hidden="true" style="font-family:'Fraunces',serif;font-weight:700;font-size:clamp(88px,13vw,196px);line-height:.8;letter-spacing:-0.05em;color:#A65A38">02</span>
+<div style="flex:1 1 360px;display:flex;flex-direction:column;gap:14px">
+<span style="font-size:14px;font-weight:700;letter-spacing:0.14em;text-transform:uppercase;color:#7A3F22">Case study · Le Brownie · D2C desserts</span>
+<h3 style="margin:0;font-family:'Fraunces',serif;font-weight:700;font-size:clamp(34px,4.6vw,64px);line-height:1.04;letter-spacing:-0.025em">A new name, weeks before Diwali, the peak sales season</h3>
+</div>
+</div>
+<div style="display:flex;flex-wrap:wrap;gap:36px 40px">
+<div class="reveal" style="--a:0%;--b:40%;flex:1 1 260px;display:flex;flex-direction:column;gap:10px;border-top:2px solid #261C18;padding-top:20px"><h4 style="margin:0;font-family:'Fraunces',serif;font-weight:700;font-size:22px">The challenge</h4><p style="margin:0;font-size:17px;line-height:1.6;color:#3A2E28">In August the founder rebranded from Priyaaash – The Bakehouse to Le Brownie. The new name had zero awareness. It needed a fresh identity, a new website and a strong first festive season.</p></div>
+<div class="reveal" style="--a:8%;--b:48%;flex:1 1 260px;display:flex;flex-direction:column;gap:10px;border-top:2px solid #261C18;padding-top:20px"><h4 style="margin:0;font-family:'Fraunces',serif;font-weight:700;font-size:22px">My role</h4><p style="margin:0;font-size:17px;line-height:1.6;color:#3A2E28">Owned creative strategy, website content and structure, campaigns, and creative direction, working with the founder, a performance agency running Meta ads, a videographer, an editor, production vendors and creators.</p></div>
+<div class="reveal" style="--a:16%;--b:56%;flex:1 1 260px;display:flex;flex-direction:column;gap:10px;border-top:2px solid #261C18;padding-top:20px"><h4 style="margin:0;font-family:'Fraunces',serif;font-weight:700;font-size:22px">The insight</h4><p style="margin:0;font-size:17px;line-height:1.6;color:#3A2E28">Diwali gifting is crowded with traditional mithai, so a premium, giftable brownie in festive tins could stand out as something fresh.</p></div>
+</div>
+
+<div class="reveal" style="display:flex;flex-direction:column;gap:20px">
+<h4 style="margin:0;font-family:'Fraunces',serif;font-weight:700;font-size:30px">Audience → campaign</h4>
+<div style="display:flex;flex-wrap:wrap;gap:16px">
+<div class="lift" style="flex:1 1 240px;background:#FAF6F0;border-radius:20px;padding:24px;display:flex;flex-direction:column;gap:6px"><span style="font-weight:700;font-size:18px">Corporate gifting</span><span style="color:#3A2E28">→ B2B campaign, a key sales driver</span></div>
+<div class="lift" style="flex:1 1 240px;background:#FAF6F0;border-radius:20px;padding:24px;display:flex;flex-direction:column;gap:6px"><span style="font-weight:700;font-size:18px">Festive gifting</span><span style="color:#3A2E28">→ Diwali, Christmas, New Year</span></div>
+<div class="lift" style="flex:1 1 240px;background:#FAF6F0;border-radius:20px;padding:24px;display:flex;flex-direction:column;gap:6px"><span style="font-weight:700;font-size:18px">Self-indulgence</span><span style="color:#3A2E28">→ Everyday treat content</span></div>
+</div>
+</div>
+
+<div style="display:flex;flex-wrap:wrap;gap:24px">
+<div class="reveal" style="--a:0%;--b:45%;flex:1 1 200px;display:flex"><div class="panel" style="flex:1;min-height:420px;position:relative;overflow:hidden;background:#F2DCC0;border-radius:28px">
+<svg viewBox="0 0 300 420" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Illustration of a pink floral tin holding nine brownie flavours, seen from above" style="position:absolute;top:0;left:0;width:100%;height:100%">
+<g transform="translate(150 206) scale(.74) translate(-150 -206)"><rect x="28" y="84" width="244" height="244" rx="16" fill="#E8B4B8"/>
+<rect x="44" y="100" width="212" height="212" rx="9" fill="#F7E4E4"/>
+<g>
+<rect x="52" y="108" width="62" height="62" rx="7" fill="#4A2A1E"/><rect x="119" y="108" width="62" height="62" rx="7" fill="#D9A86C"/><rect x="186" y="108" width="62" height="62" rx="7" fill="#B8503C"/>
+<rect x="52" y="175" width="62" height="62" rx="7" fill="#8FA878"/><rect x="119" y="175" width="62" height="62" rx="7" fill="#6B3B28"/><rect x="186" y="175" width="62" height="62" rx="7" fill="#E6A0A0"/>
+<rect x="52" y="242" width="62" height="62" rx="7" fill="#C98B5B"/><rect x="119" y="242" width="62" height="62" rx="7" fill="#3A2018"/><rect x="186" y="242" width="62" height="62" rx="7" fill="#E0A24F"/>
+</g>
+<g fill="#FAF6F0" opacity=".35"><rect x="62" y="118" width="20" height="8" rx="4"/><rect x="196" y="252" width="22" height="8" rx="4"/><rect x="128" y="186" width="18" height="8" rx="4"/></g></g>
+<g fill="#F2A33A"><circle cx="22" cy="46" r="9"/><circle cx="40" cy="36" r="8"/><circle cx="282" cy="360" r="9"/><circle cx="262" cy="372" r="7"/></g>
+<path d="M214 62 Q234 86 254 62 Z" fill="#E0A040"/><path d="M234 60 Q226 46 234 30 Q242 46 234 60Z" fill="#FFD66B"/>
+</svg>
+<span style="position:absolute;left:20px;bottom:20px;background:#FAF6F0;color:#261C18;font-size:13px;font-weight:500;border-radius:999px;padding:6px 14px">01 · Catalogue</span>
+</div></div>
+<div class="reveal" style="--a:8%;--b:53%;flex:1 1 200px;display:flex"><div class="panel" style="flex:1;min-height:420px;position:relative;overflow:hidden;background:#C8402A;border-radius:28px">
+<svg viewBox="0 0 300 420" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Illustration of brownies on a plate flanked by lit diyas and marigolds for Diwali" style="position:absolute;top:0;left:0;width:100%;height:100%">
+<rect width="300" height="420" fill="#C8402A"/>
+<path d="M0 420 L0 250 L300 120 L300 420Z" fill="#E0A040" opacity=".92"/>
+<g transform="translate(150 200) scale(.88) translate(-150 -200)"><circle cx="150" cy="200" r="102" fill="#F6E7C8"/><circle cx="150" cy="200" r="84" fill="none" stroke="#E0A040" stroke-width="3"/>
+<g transform="rotate(14 150 200)"><rect x="89" y="137" width="58" height="58" rx="6" fill="#3A2018"/><rect x="153" y="137" width="58" height="58" rx="6" fill="#D9A86C"/><rect x="89" y="201" width="58" height="58" rx="6" fill="#B8503C"/><rect x="153" y="201" width="58" height="58" rx="6" fill="#E0A24F"/></g></g>
+<g fill="#F2A33A"><circle cx="30" cy="36" r="14"/><circle cx="56" cy="24" r="13"/><circle cx="50" cy="54" r="13"/><circle cx="24" cy="66" r="12"/></g>
+<g fill="#E07B1A"><circle cx="30" cy="36" r="5"/><circle cx="56" cy="24" r="5"/><circle cx="50" cy="54" r="5"/><circle cx="24" cy="66" r="5"/></g>
+<g transform="translate(150 340) scale(.8) translate(-150 -340)"><circle cx="70" cy="326" r="26" fill="#FFD66B" opacity=".28"/><circle cx="230" cy="326" r="26" fill="#FFD66B" opacity=".28"/>
+<path d="M44 350 Q70 392 96 350 Z" fill="#E0A040" stroke="#8C5A10" stroke-width="2"/><path d="M70 348 Q58 328 70 304 Q82 328 70 348Z" fill="#FFD66B"/>
+<path d="M204 350 Q230 392 256 350 Z" fill="#E0A040" stroke="#8C5A10" stroke-width="2"/><path d="M230 348 Q218 328 230 304 Q242 328 230 348Z" fill="#FFD66B"/></g>
+</svg>
+<span style="position:absolute;left:20px;bottom:20px;background:#FAF6F0;color:#261C18;font-size:13px;font-weight:500;border-radius:999px;padding:6px 14px">02 · Diwali styling</span>
+</div></div>
+<div class="reveal" style="--a:16%;--b:61%;flex:1 1 200px;display:flex"><div class="panel" style="flex:1;min-height:420px;position:relative;overflow:hidden;background:#F2DCC0;border-radius:28px">
+<svg viewBox="0 0 300 420" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Illustration of a fudgy brownie broken in two, a texture close-up" style="position:absolute;top:0;left:0;width:100%;height:100%">
+<g transform="translate(60 66)"><g fill="#E8B4B8"><ellipse cx="0" cy="-22" rx="11" ry="16"/><ellipse cx="0" cy="22" rx="11" ry="16"/><ellipse cx="-22" cy="0" rx="16" ry="11"/><ellipse cx="22" cy="0" rx="16" ry="11"/></g><circle r="9" fill="#E0A040"/></g>
+<g transform="translate(150 220) scale(.8) translate(-150 -220)"><ellipse cx="150" cy="322" rx="104" ry="10" fill="#261C18" opacity=".15"/>
+<rect x="46" y="120" width="208" height="196" rx="22" fill="#3A2018"/>
+<rect x="56" y="130" width="188" height="176" rx="16" fill="#4F2C1E"/>
+<path d="M76 160 q30 14 50 -6 M168 154 q30 -8 56 10 M70 232 q40 -16 66 4 M170 244 q30 14 60 -8" fill="none" stroke="#6B3B28" stroke-width="3" stroke-linecap="round"/>
+<g fill="#1F100A"><rect x="84" y="196" width="16" height="10" rx="3" transform="rotate(-18 92 201)"/><rect x="196" y="190" width="16" height="10" rx="3" transform="rotate(14 204 195)"/><rect x="100" y="270" width="16" height="10" rx="3" transform="rotate(10 108 275)"/><rect x="204" y="268" width="16" height="10" rx="3" transform="rotate(-12 212 273)"/></g>
+<path d="M148 118 L156 158 L147 192 L157 228 L148 262 L158 318 L140 318 L149 262 L139 226 L148 192 L139 158 Z" fill="#F2DCC0"/>
+<path d="M156 158 L147 192 L157 228 L148 262 L158 318 M139 158 L148 192 L139 226 L149 262 L140 318" fill="none" stroke="#8B5A3C" stroke-width="5" stroke-linejoin="round"/>
+<g fill="#3A2018"><circle cx="86" cy="344" r="5"/><circle cx="118" cy="356" r="3.5"/><circle cx="190" cy="350" r="6"/><circle cx="224" cy="338" r="3.5"/><circle cx="156" cy="364" r="4"/></g></g>
+</svg>
+<span style="position:absolute;left:20px;bottom:20px;background:#FAF6F0;color:#261C18;font-size:13px;font-weight:500;border-radius:999px;padding:6px 14px">03 · Texture close-up</span>
+</div></div>
+</div>
+
+<div class="reveal" style="display:flex;flex-direction:column;gap:20px">
+<h4 style="margin:0;font-family:'Fraunces',serif;font-weight:700;font-size:30px">How I ran a 25-setup, two-day shoot</h4>
+<div style="display:flex;flex-wrap:wrap;align-items:center;gap:10px 12px;font-size:16px;font-weight:500">
+<span class="step" style="background:#FAF6F0;border-radius:999px;padding:12px 20px">Brief</span><span aria-hidden="true">→</span>
+<span class="step" style="background:#FAF6F0;border-radius:999px;padding:12px 20px">References per angle</span><span aria-hidden="true">→</span>
+<span class="step" style="background:#FAF6F0;border-radius:999px;padding:12px 20px">Prop collection</span><span aria-hidden="true">→</span>
+<span class="step" style="background:#FAF6F0;border-radius:999px;padding:12px 20px">25 setups in two days</span><span aria-hidden="true">→</span>
+<span class="step" style="background:#FAF6F0;border-radius:999px;padding:12px 20px">On-set direction</span><span aria-hidden="true">→</span>
+<span class="step" style="background:#FAF6F0;border-radius:999px;padding:12px 20px">Edit</span><span aria-hidden="true">→</span>
+<span class="step" style="background:#FAF6F0;border-radius:999px;padding:12px 20px">Brand check</span>
+</div>
+</div>
+
+<div style="display:flex;flex-wrap:wrap;gap:20px">
+<div class="reveal" style="--a:0%;--b:40%;flex:1 1 280px;display:flex"><div class="lift" style="flex:1;background:#261C18;color:#FAF6F0;border-radius:24px;padding:32px;display:flex;flex-direction:column;gap:8px"><span style="font-family:'Fraunces',serif;font-weight:700;font-size:64px;line-height:1;color:#E3A07C" data-count>5.4x</span><span style="font-size:16px;line-height:1.5;color:#E8DDD0">ROAS on Meta for the Diwali creatives: ₹3.9L revenue on ₹70K spend</span></div></div>
+<div class="reveal" style="--a:8%;--b:48%;flex:1 1 280px;display:flex"><div class="lift" style="flex:1;background:#FAF6F0;border-radius:24px;padding:32px;display:flex;flex-direction:column;gap:8px"><span style="font-family:'Fraunces',serif;font-weight:700;font-size:64px;line-height:1;color:#A65A38" data-count>+80%</span><span style="font-size:16px;line-height:1.5;color:#3A2E28">Higher ROAS than the ~3x the brand held as Priyaaash</span></div></div>
+<div class="reveal" style="--a:16%;--b:56%;flex:1 1 280px;display:flex"><div class="lift" style="flex:1;background:#FAF6F0;border-radius:24px;padding:32px;display:flex;flex-direction:column;gap:8px"><span style="font-family:'Fraunces',serif;font-weight:700;font-size:64px;line-height:1;color:#A65A38">3 mo</span><span style="font-size:16px;line-height:1.5;color:#3A2E28">From rebrand to a profitable festive campaign</span></div></div>
+</div>
+<p style="margin:-32px 0 0;font-size:15px;color:#4A3F39">Meta ads were run by the performance agency, using creatives I directed.</p>
+</div>
+</section>
+
+<!-- CASE 03 · CREATORS -->
+<section data-card class="dark" style="background:#261C18;color:#FAF6F0;border-radius:40px 40px 0 0;position:relative;margin-top:-40px">
+<div style="max-width:1280px;margin:0 auto;box-sizing:border-box;padding:104px 32px;display:flex;flex-direction:column;gap:64px">
+<div class="reveal" style="display:flex;flex-wrap:wrap;align-items:flex-end;gap:16px 40px">
+<span aria-hidden="true" style="font-family:'Fraunces',serif;font-weight:700;font-size:clamp(88px,13vw,196px);line-height:.8;letter-spacing:-0.05em;color:#E3A07C">03</span>
+<div style="flex:1 1 360px;display:flex;flex-direction:column;gap:14px">
+<span style="font-size:14px;font-weight:700;letter-spacing:0.14em;text-transform:uppercase;color:#E3A07C">Case study · Influencer marketing · both brands</span>
+<h3 style="margin:0;font-family:'Fraunces',serif;font-weight:700;font-size:clamp(34px,4.6vw,64px);line-height:1.04;letter-spacing:-0.025em">Creator-led reach on a lean budget</h3>
+</div>
+</div>
+<div style="display:flex;flex-wrap:wrap;gap:36px 40px">
+<div class="reveal" style="--a:0%;--b:40%;flex:1 1 260px;display:flex;flex-direction:column;gap:10px;border-top:2px solid #E3A07C;padding-top:20px"><h4 style="margin:0;font-family:'Fraunces',serif;font-weight:700;font-size:22px">The problem</h4><p style="margin:0;font-size:17px;line-height:1.6;color:#E8DDD0">Two young brands needed reach and social proof, without budgets for paid influencer campaigns.</p></div>
+<div class="reveal" style="--a:8%;--b:48%;flex:1 1 260px;display:flex;flex-direction:column;gap:10px;border-top:2px solid #E3A07C;padding-top:20px"><h4 style="margin:0;font-family:'Fraunces',serif;font-weight:700;font-size:22px">My role</h4><p style="margin:0;font-size:17px;line-height:1.6;color:#E8DDD0">I ran the creator programme for Tiny Dreams and Le Brownie: shortlisting, outreach, briefs and delivery.</p></div>
+<div class="reveal" style="--a:16%;--b:56%;flex:1 1 260px;display:flex;flex-direction:column;gap:10px;border-top:2px solid #E3A07C;padding-top:20px"><h4 style="margin:0;font-family:'Fraunces',serif;font-weight:700;font-size:22px">The strategy</h4><p style="margin:0;font-size:17px;line-height:1.6;color:#E8DDD0">Barter collaborations, with a creative brief ideated for each creator from their profile, audience match and the brand's campaign needs, so every post felt native to the creator and on-brand.</p></div>
+</div>
+<div style="display:flex;flex-wrap:wrap;gap:24px">
+<div class="reveal" style="--a:0%;--b:45%;flex:1 1 260px;display:flex"><div class="lift" style="flex:1;background:#35271F;border-radius:28px;padding:36px;display:flex;flex-direction:column;gap:8px"><span style="font-family:'Fraunces',serif;font-weight:700;font-size:clamp(72px,9vw,128px);line-height:.9;color:#E3A07C" data-count>25+</span><span style="font-size:17px;color:#E8DDD0">Creators for Tiny Dreams</span></div></div>
+<div class="reveal" style="--a:8%;--b:53%;flex:1 1 260px;display:flex"><div class="lift" style="flex:1;background:#35271F;border-radius:28px;padding:36px;display:flex;flex-direction:column;gap:8px"><span style="font-family:'Fraunces',serif;font-weight:700;font-size:clamp(72px,9vw,128px);line-height:.9;color:#E3A07C" data-count>10+</span><span style="font-size:17px;color:#E8DDD0">Creators for Le Brownie</span></div></div>
+<div class="reveal" style="--a:16%;--b:61%;flex:2 1 420px;display:flex"><div style="flex:1;background:#35271F;border-radius:28px;padding:36px;display:flex;flex-direction:column;gap:20px;justify-content:center">
+<h4 style="margin:0;font-family:'Fraunces',serif;font-weight:700;font-size:24px">Two creator ideas that worked</h4>
+<div style="display:flex;flex-direction:column;gap:6px"><span style="font-weight:700;font-size:18px;color:#E3A07C">Baby comfort</span><span style="line-height:1.55;color:#E8DDD0">A creator who speaks to new moms, not just babies. Idea: "3 things that made my new-mom life easier".</span></div>
+<div style="display:flex;flex-direction:column;gap:6px"><span style="font-weight:700;font-size:18px;color:#E3A07C">Gifting, the top sales driver</span><span style="line-height:1.55;color:#E8DDD0">"One thing you can never have enough of": baby clothing, unboxed as a gift set.</span></div>
+</div></div>
+</div>
+<div class="reveal" style="display:flex;flex-wrap:wrap;align-items:center;gap:10px 12px;font-size:16px;font-weight:500">
+<span class="step" style="background:#35271F;border-radius:999px;padding:12px 20px">Shortlist</span><span aria-hidden="true">→</span>
+<span class="step" style="background:#35271F;border-radius:999px;padding:12px 20px">Outreach</span><span aria-hidden="true">→</span>
+<span class="step" style="background:#35271F;border-radius:999px;padding:12px 20px">Brief</span><span aria-hidden="true">→</span>
+<span class="step" style="background:#35271F;border-radius:999px;padding:12px 20px">Delivery</span>
+</div>
+</div>
+</section>
+</div>
+
+<!-- BRAND MANAGEMENT -->
+<section style="max-width:1280px;width:100%;box-sizing:border-box;margin:0 auto;padding:112px 32px 80px;display:flex;flex-direction:column;gap:48px">
+<div class="reveal" style="display:flex;flex-direction:column;gap:16px">
+<span style="font-size:14px;font-weight:700;letter-spacing:0.14em;text-transform:uppercase;color:#7A3F22">Across both brands</span>
+<h2 style="margin:0;font-family:'Fraunces',serif;font-weight:700;font-size:clamp(36px,5vw,72px);letter-spacing:-0.03em;line-height:1">Running the brand behind the creative.</h2>
+</div>
+<div style="display:flex;flex-wrap:wrap;gap:20px">
+<div class="reveal" style="--a:0%;--b:42%;flex:1 1 440px;display:flex"><div class="lift" style="flex:1;background:#F1E9DE;border-radius:24px;padding:32px;display:flex;flex-direction:column;gap:10px"><h3 style="margin:0;font-family:'Fraunces',serif;font-weight:700;font-size:28px">Brand POC</h3><p style="margin:0;font-size:17px;line-height:1.6;color:#3A2E28">Overall point of contact for both brands, handling sales and vendors, and leading communication between the agency and the brand team.</p></div></div>
+<div class="reveal" style="--a:8%;--b:50%;flex:1 1 440px;display:flex"><div class="lift" style="flex:1;background:#F1E9DE;border-radius:24px;padding:32px;display:flex;flex-direction:column;gap:10px"><h3 style="margin:0;font-family:'Fraunces',serif;font-weight:700;font-size:28px">Setups</h3><p style="margin:0;font-size:17px;line-height:1.6;color:#3A2E28">Set up and managed the Meta ad account, Shopify, Razorpay and Google tools.</p></div></div>
+<div class="reveal" style="--a:16%;--b:58%;flex:1 1 440px;display:flex"><div class="lift" style="flex:1;background:#F1E9DE;border-radius:24px;padding:32px;display:flex;flex-direction:column;gap:10px"><h3 style="margin:0;font-family:'Fraunces',serif;font-weight:700;font-size:28px">Website</h3><p style="margin:0;font-size:17px;line-height:1.6;color:#3A2E28">Built Le Brownie's website around its brand positioning: content, structure, copy and imagery.</p></div></div>
+<div class="reveal" style="--a:24%;--b:66%;flex:1 1 440px;display:flex"><div class="lift" style="flex:1;background:#F1E9DE;border-radius:24px;padding:32px;display:flex;flex-direction:column;gap:10px"><h3 style="margin:0;font-family:'Fraunces',serif;font-weight:700;font-size:28px">Creative and social media</h3><p style="margin:0;font-size:17px;line-height:1.6;color:#3A2E28">Creatives end to end, from ideation and shoot to edit and launch. Managed Instagram for both brands.</p></div></div>
+</div>
+</section>
+
+<!-- APPROACH -->
+<section id="approach" class="dark" style="background:#261C18;color:#FAF6F0">
+<div style="max-width:1280px;margin:0 auto;box-sizing:border-box;padding:112px 32px;display:flex;flex-direction:column;gap:56px">
+<div class="reveal" style="display:flex;flex-direction:column;gap:16px">
+<span style="font-size:14px;font-weight:700;letter-spacing:0.14em;text-transform:uppercase;color:#E3A07C">How I work</span>
+<h2 style="margin:0;font-family:'Fraunces',serif;font-weight:700;font-size:clamp(34px,4.6vw,60px);line-height:1.05;letter-spacing:-0.02em;max-width:900px">Five steps from audience truth to a sale.</h2>
+</div>
+<div style="display:flex;flex-wrap:wrap;gap:20px">
+<div class="reveal" style="--a:0%;--b:40%;flex:1 1 200px;display:flex"><div class="lift" style="flex:1;background:#35271F;border-radius:20px;padding:28px;display:flex;flex-direction:column;gap:10px"><span style="font-family:'Fraunces',serif;font-weight:700;font-size:32px;color:#E3A07C">01</span><h3 style="margin:0;font-size:22px;font-weight:700">Insight</h3><p style="margin:0;font-size:16px;line-height:1.55;color:#E8DDD0">Find who the audience really is and the human truth that connects them to the brand.</p></div></div>
+<div class="reveal" style="--a:6%;--b:46%;flex:1 1 200px;display:flex"><div class="lift" style="flex:1;background:#35271F;border-radius:20px;padding:28px;display:flex;flex-direction:column;gap:10px"><span style="font-family:'Fraunces',serif;font-weight:700;font-size:32px;color:#E3A07C">02</span><h3 style="margin:0;font-size:22px;font-weight:700">Idea</h3><p style="margin:0;font-size:16px;line-height:1.55;color:#E8DDD0">Turn that truth into a campaign idea and content pillars only this brand could own.</p></div></div>
+<div class="reveal" style="--a:12%;--b:52%;flex:1 1 200px;display:flex"><div class="lift" style="flex:1;background:#35271F;border-radius:20px;padding:28px;display:flex;flex-direction:column;gap:10px"><span style="font-family:'Fraunces',serif;font-weight:700;font-size:32px;color:#E3A07C">03</span><h3 style="margin:0;font-size:22px;font-weight:700">Direction</h3><p style="margin:0;font-size:16px;line-height:1.55;color:#E8DDD0">Brief, references, props and on-set direction, so every frame carries the idea.</p></div></div>
+<div class="reveal" style="--a:18%;--b:58%;flex:1 1 200px;display:flex"><div class="lift" style="flex:1;background:#35271F;border-radius:20px;padding:28px;display:flex;flex-direction:column;gap:10px"><span style="font-family:'Fraunces',serif;font-weight:700;font-size:32px;color:#E3A07C">04</span><h3 style="margin:0;font-size:22px;font-weight:700">Results</h3><p style="margin:0;font-size:16px;line-height:1.55;color:#E8DDD0">Read what the audience responds to: engagement, creatives that win, and sales.</p></div></div>
+<div class="reveal" style="--a:24%;--b:64%;flex:1 1 200px;display:flex"><div class="lift" style="flex:1;background:#35271F;border-radius:20px;padding:28px;display:flex;flex-direction:column;gap:10px"><span style="font-family:'Fraunces',serif;font-weight:700;font-size:32px;color:#E3A07C">05</span><h3 style="margin:0;font-size:22px;font-weight:700">Learn</h3><p style="margin:0;font-size:16px;line-height:1.55;color:#E8DDD0">Feed what worked back into the next round of strategy and ideas.</p></div></div>
+</div>
+</div>
+</section>
+
+<!-- ABOUT / EXPERIENCE -->
+<section id="about" style="max-width:1280px;width:100%;box-sizing:border-box;margin:0 auto;padding:112px 32px 80px;display:flex;flex-direction:column;gap:64px">
+<div class="reveal" style="display:flex;flex-wrap:wrap;gap:32px 64px">
+<div style="flex:1 1 200px;font-size:14px;font-weight:700;letter-spacing:0.14em;text-transform:uppercase;color:#7A3F22">About</div>
+<p style="flex:3 1 520px;margin:0;font-family:'Fraunces',serif;font-weight:600;font-size:clamp(24px,3vw,38px);line-height:1.25;letter-spacing:-0.01em">I analyse creative performance with performance teams, then iterate: ensuring every platform carries the same brand, while managing account setups and the vendors, creators and teams behind each launch.</p>
+</div>
+
+<div class="reveal" style="display:flex;flex-direction:column;border-top:1.5px solid #261C18">
+<div style="display:flex;flex-wrap:wrap;align-items:baseline;gap:8px 32px;padding:28px 0;border-bottom:1px solid #D9CBBB">
+<span style="flex:1 1 160px;font-size:16px;font-weight:500;color:#5E524B">Jan – Dec 2026</span>
+<span style="flex:3 1 280px;font-family:'Fraunces',serif;font-weight:700;font-size:28px;letter-spacing:-0.01em">Associate Brand Manager – Content</span>
+<span style="flex:2 1 220px;font-size:17px;color:#4A3F39">Majestic Outfits (Profitstory.ai), Coimbatore</span>
+</div>
+<div style="display:flex;flex-wrap:wrap;align-items:baseline;gap:8px 32px;padding:28px 0;border-bottom:1px solid #D9CBBB">
+<span style="flex:1 1 160px;font-size:16px;font-weight:500;color:#5E524B">Mar – May 2025</span>
+<span style="flex:3 1 280px;font-family:'Fraunces',serif;font-weight:700;font-size:28px;letter-spacing:-0.01em">Software Development Engineer 1</span>
+<span style="flex:2 1 220px;font-size:17px;color:#4A3F39">UST Global · Campus placement</span>
+</div>
+<div style="display:flex;flex-wrap:wrap;align-items:baseline;gap:8px 32px;padding:28px 0;border-bottom:1.5px solid #261C18">
+<span style="flex:1 1 160px;font-size:16px;font-weight:500;color:#5E524B">2024</span>
+<span style="flex:3 1 280px;font-family:'Fraunces',serif;font-weight:700;font-size:28px;letter-spacing:-0.01em">B.E. Computer Science and Engineering</span>
+<span style="flex:2 1 220px;font-size:17px;color:#4A3F39">Bannari Amman Institute of Technology · CGPA 8.36</span>
+</div>
+</div>
+
+<div style="display:flex;flex-wrap:wrap;gap:40px 32px">
+<div class="reveal" style="--a:0%;--b:40%;flex:1 1 240px;display:flex;flex-direction:column;gap:14px">
+<h3 style="margin:0;font-family:'Fraunces',serif;font-weight:700;font-size:22px;color:#7A3F22">Skills</h3>
+<ul style="margin:0;padding:0;list-style:none;display:flex;flex-direction:column;gap:9px;font-size:17px;line-height:1.4;color:#3A2E28">
+<li>Consumer psychology, insight and research</li><li>Campaign strategy and ideation</li><li>Creative direction and shoot production</li><li>Brand strategy and positioning</li><li>Performance-based creatives</li><li>Influencer and creator strategy</li>
+</ul>
+</div>
+<div class="reveal" style="--a:8%;--b:48%;flex:1 1 240px;display:flex;flex-direction:column;gap:14px">
+<h3 style="margin:0;font-family:'Fraunces',serif;font-weight:700;font-size:22px;color:#7A3F22">Tools</h3>
+<ul style="margin:0;padding:0;list-style:none;display:flex;flex-direction:column;gap:9px;font-size:17px;line-height:1.4;color:#3A2E28">
+<li>Meta Ads Manager · Meta Business Portfolio</li><li>Shopify · Razorpay · Google tools</li><li>Instagram · Canva</li><li>Google Workspace · Excel · Notion</li><li>ChatGPT · Claude</li>
+</ul>
+</div>
+<div class="reveal" style="--a:16%;--b:56%;flex:1 1 240px;display:flex;flex-direction:column;gap:14px">
+<h3 style="margin:0;font-family:'Fraunces',serif;font-weight:700;font-size:22px;color:#7A3F22">Leadership</h3>
+<ul style="margin:0;padding:0;list-style:none;display:flex;flex-direction:column;gap:9px;font-size:17px;line-height:1.4;color:#3A2E28">
+<li>President, TEDx BitSathy (2023–24)</li><li>Professional Service Director, Rotaract Club (2024–25)</li><li>President, Step Up Warriors dance team</li><li>CAT 2025: 80th percentile</li>
+</ul>
+</div>
+<div class="reveal" style="--a:24%;--b:64%;flex:1 1 240px;display:flex;flex-direction:column;gap:14px">
+<h3 style="margin:0;font-family:'Fraunces',serif;font-weight:700;font-size:22px;color:#7A3F22">Languages</h3>
+<ul style="margin:0;padding:0;list-style:none;display:flex;flex-direction:column;gap:9px;font-size:17px;line-height:1.4;color:#3A2E28">
+<li>English</li><li>Tamil</li><li>Hindi</li><li>Japanese (JLPT N5)</li>
+</ul>
+</div>
+</div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="dark" style="background:#261C18;color:#FAF6F0">
+<div style="max-width:1280px;margin:0 auto;box-sizing:border-box;padding:112px 32px 48px;display:flex;flex-direction:column;gap:56px">
+<div class="reveal" style="display:flex;flex-direction:column;gap:28px">
+<span style="font-size:14px;font-weight:700;letter-spacing:0.14em;text-transform:uppercase;color:#E3A07C">Let's work together</span>
+<h2 style="margin:0;font-family:'Fraunces',serif;font-weight:700;font-size:clamp(48px,10vw,152px);line-height:.94;letter-spacing:-0.04em">Have a brand <span style="color:#E3A07C">to grow?</span></h2>
+<p style="margin:0;max-width:760px;font-size:20px;line-height:1.55;color:#E8DDD0">Open to creative strategy, content strategy and brand roles, and to freelance projects in creative direction, content strategy and influencer marketing.</p>
+<div style="display:flex;flex-wrap:wrap;gap:8px 40px">
+<a class="hl" href="mailto:kanishka24krk@gmail.com" style="transition:color .3s;font-family:'Fraunces',serif;font-weight:600;font-size:clamp(22px,2.8vw,36px);border-bottom:2px solid #E3A07C;min-height:44px">kanishka24krk@gmail.com</a>
+<a class="hl" href="tel:+917540015860" style="transition:color .3s;font-family:'Fraunces',serif;font-weight:600;font-size:clamp(22px,2.8vw,36px);border-bottom:2px solid #E3A07C;min-height:44px">+91 75400 15860</a>
+<button type="button" class="copy" data-copy="kanishka24krk@gmail.com" style="cursor:pointer;min-height:44px;box-sizing:border-box;display:flex;align-items:center;gap:10px;padding:0 22px;border:1.5px solid #E3A07C;border-radius:999px;background:transparent;color:#FAF6F0;font-family:'DM Sans',system-ui,sans-serif;font-size:15px;font-weight:700"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg><span data-copy-label aria-live="polite">Copy email</span></button>
+</div>
+</div>
+<div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:16px 32px;border-top:1px solid #5A463B;padding-top:32px;font-size:15px;color:#D9CBBB">
+<span>© 2026 Kanishka · Coimbatore, India</span>
+<nav style="display:flex;flex-wrap:wrap;gap:8px 28px;font-weight:500;color:#FAF6F0">
+<a href="https://www.linkedin.com/in/kanishka-k-r-a27789368" style="min-height:44px;display:flex;align-items:center"><span class="ul">LinkedIn</span></a>
+<a href="#top" style="min-height:44px;display:flex;align-items:center"><span class="ul">Back to top</span></a>
+</nav>
+</div>
+</div>
+</section>
+
+</div>
+
+<script>class DCLogic{constructor(){this.props={}}}
+class Component extends DCLogic {
+  renderVals() {
+    return { accent: this.props.accent ?? '#A65A38' };
+  }
+
+  componentDidMount() {
+    if (this._fxOn) return;
+    this._fxOn = true;
+    this._off = [];
+    try { this.siteFx(); } catch (err) { /* nav and copy button are optional extras */ }
+    try { this.motion(); } catch (err) { /* page stays fully readable without motion */ }
+  }
+
+  siteFx() {
+    var doc = document, win = window, off = this._off;
+    var reduce = !!(false);
+
+    /* sticky nav: current-section marker, hide on scroll down, show on scroll up */
+    var bar = doc.querySelector('[data-navbar]');
+    var links = Array.prototype.slice.call(doc.querySelectorAll('[data-navlink]'));
+    var ids = ['work', 'approach', 'about', 'contact'];
+    var lastY = win.pageYOffset || 0, raf = 0;
+    var update = function () {
+      raf = 0;
+      var y = win.pageYOffset || doc.documentElement.scrollTop || 0;
+      var vh = win.innerHeight;
+      if (bar) {
+        bar.classList.toggle('sc', y > 10);
+        if (!reduce) {
+          var dy = y - lastY;
+          if (y < 140 || dy < -6) bar.classList.remove('hide');
+          else if (dy > 6 && !bar.contains(doc.activeElement)) bar.classList.add('hide');
+        }
+      }
+      lastY = y;
+      var cur = '';
+      ids.forEach(function (id) {
+        var el = doc.getElementById(id);
+        if (el && el.getBoundingClientRect().top <= vh * 0.4) cur = id;
+      });
+      links.forEach(function (a) {
+        var on = a.getAttribute('data-navlink') === cur;
+        var target = a.classList.contains('btn') ? a : a.querySelector('.ul');
+        if (target) target.classList.toggle('on', on);
+        if (on) a.setAttribute('aria-current', 'location'); else a.removeAttribute('aria-current');
+      });
+    };
+    var onScroll = function () { if (!raf) raf = requestAnimationFrame(update); };
+    win.addEventListener('scroll', onScroll, { passive: true, capture: true });
+    win.addEventListener('resize', onScroll);
+    update();
+    off.push(function () {
+      win.removeEventListener('scroll', onScroll, { capture: true });
+      win.removeEventListener('resize', onScroll);
+    });
+
+    /* copy email */
+    var btn = doc.querySelector('[data-copy]');
+    if (btn) {
+      var label = btn.querySelector('[data-copy-label]');
+      var timer = 0;
+      var say = function (msg) {
+        if (!label) return;
+        label.textContent = msg;
+        clearTimeout(timer);
+        timer = setTimeout(function () { label.textContent = 'Copy email'; }, 2200);
+      };
+      var fallback = function (text) {
+        var ta = doc.createElement('textarea');
+        ta.value = text;
+        ta.setAttribute('readonly', '');
+        ta.style.position = 'fixed';
+        ta.style.opacity = '0';
+        doc.body.appendChild(ta);
+        ta.select();
+        var ok = false;
+        try { ok = doc.execCommand('copy'); } catch (err) {}
+        doc.body.removeChild(ta);
+        return ok;
+      };
+      var onCopy = function () {
+        var text = btn.getAttribute('data-copy');
+        var done = function (ok) { say(ok ? 'Copied. Say hello!' : 'Select the email above'); };
+        if (win.navigator && navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(text).then(function () { done(true); }, function () { done(fallback(text)); });
+        } else {
+          done(fallback(text));
+        }
+      };
+      btn.addEventListener('click', onCopy);
+      off.push(function () { btn.removeEventListener('click', onCopy); clearTimeout(timer); });
+    }
+  }
+
+  componentWillUnmount() {
+    (this._off || []).forEach(function (f) { try { f(); } catch (err) {} });
+    this._off = [];
+    this._fxOn = false;
+  }
+
+  motion() {
+    var doc = document, win = window, off = this._off;
+    if (false) return;
+    var now = function () { return performance.now(); };
+    var rnd = function (s) { return s.charAt(Math.floor(Math.random() * s.length)); };
+    var clamp = function (v, a, b) { return Math.max(a, Math.min(b, v)); };
+    var pickLike = function (c) {
+      if (/[A-Z]/.test(c)) return rnd('CEOSNUZAHRXVT');
+      if (/[a-z]/.test(c)) return rnd('aceonsuvrzxw');
+      if (/[0-9]/.test(c)) return rnd('0123456789');
+      return c;
+    };
+
+    /* 2. DECODING TITLES */
+    var decode = function (el, dur) {
+      if (el._busy) return;
+      el._busy = true;
+      var walker = doc.createTreeWalker(el, NodeFilter.SHOW_TEXT);
+      var items = [], total = 0, node;
+      while ((node = walker.nextNode())) {
+        var s = node.nodeValue;
+        if (!s.trim()) continue;
+        items.push({ n: node, s: s, locks: [] });
+        total += s.length;
+      }
+      if (!items.length) { el._busy = false; return; }
+      if (el.tagName !== 'SPAN' && !el.hasAttribute('aria-label')) {
+        el.setAttribute('aria-label', items.map(function (it) { return it.s; }).join(' ').replace(/\s+/g, ' ').trim());
+      }
+      var g = 0;
+      items.forEach(function (it) {
+        for (var i = 0; i < it.s.length; i++, g++) {
+          it.locks.push(dur * 0.72 * (g / total) + Math.random() * dur * 0.28);
+        }
+      });
+      el.style.minHeight = el.offsetHeight + 'px';
+      var t0 = now(), last = 0;
+      var tick = function () {
+        var t = now() - t0;
+        if (t < last + 38 && t < dur) { requestAnimationFrame(tick); return; }
+        last = t;
+        var done = t >= dur;
+        items.forEach(function (it) {
+          if (done) { it.n.nodeValue = it.s; return; }
+          var out = '';
+          for (var i = 0; i < it.s.length; i++) {
+            var c = it.s.charAt(i);
+            out += (!/[A-Za-z0-9]/.test(c) || t >= it.locks[i]) ? c : pickLike(c);
+          }
+          it.n.nodeValue = out;
+        });
+        if (done) { el.style.minHeight = ''; el._busy = false; return; }
+        requestAnimationFrame(tick);
+      };
+      requestAnimationFrame(tick);
+    };
+
+    /* 3. COUNT-UP NUMBERS */
+    var ease = function (p) { return 1 - Math.pow(1 - p, 4); };
+    var parseNums = function (txt) {
+      var re = /\d+(?:\.\d+)?/g, m, out = [];
+      while ((m = re.exec(txt))) out.push({ v: parseFloat(m[0]), d: (m[0].split('.')[1] || '').length, i: m.index, len: m[0].length });
+      return out;
+    };
+    var buildCount = function (el, p) {
+      var txt = el._orig, nums = el._nums, down = el.hasAttribute('data-down');
+      var out = '', pos = 0;
+      nums.forEach(function (nm, k) {
+        var from = 0, e;
+        if (down && k > 0) { from = nums[0].v; e = ease(clamp((p - 0.5) / 0.5, 0, 1)); }
+        else if (down) { e = ease(clamp(p / 0.55, 0, 1)); }
+        else { e = ease(p); }
+        var val = from + (nm.v - from) * e;
+        out += txt.slice(pos, nm.i) + val.toFixed(nm.d);
+        pos = nm.i + nm.len;
+      });
+      return out + txt.slice(pos);
+    };
+    var countUp = function (el) {
+      if (el._busy) return;
+      el._busy = true;
+      var dur = el.hasAttribute('data-down') ? 1900 : 1400, t0 = now();
+      var big = parseFloat(win.getComputedStyle(el).fontSize) >= 40;
+      var tick = function () {
+        var p = clamp((now() - t0) / dur, 0, 1);
+        el.textContent = p >= 1 ? el._orig : buildCount(el, p);
+        if (p < 1) { requestAnimationFrame(tick); return; }
+        el._busy = false;
+        if (big && el.animate) {
+          try {
+            el.style.transformOrigin = 'left center';
+            el.animate([{ transform: 'scale(1)' }, { transform: 'scale(1.1)', offset: 0.4 }, { transform: 'scale(1)' }], { duration: 480, easing: 'cubic-bezier(.3,1.5,.5,1)' });
+          } catch (err) {}
+        }
+      };
+      requestAnimationFrame(tick);
+    };
+
+    var counters = Array.prototype.slice.call(doc.querySelectorAll('[data-count]'));
+    var decoders = Array.prototype.slice.call(doc.querySelectorAll('[data-decode]'));
+    if ('IntersectionObserver' in win) {
+      counters.forEach(function (el) {
+        el._orig = el.textContent;
+        el._nums = parseNums(el._orig);
+        if (el._nums.length) el.textContent = buildCount(el, 0);
+      });
+      var io = new IntersectionObserver(function (entries) {
+        entries.forEach(function (en) {
+          if (!en.isIntersecting) return;
+          io.unobserve(en.target);
+          if (en.target.hasAttribute('data-count')) countUp(en.target);
+          else decode(en.target, en.target.tagName === 'SPAN' ? 750 : 1000);
+        });
+      }, { rootMargin: '0px 0px -12% 0px', threshold: 0.01 });
+      counters.forEach(function (el) { if (el._nums.length) io.observe(el); });
+      decoders.forEach(function (el) { io.observe(el); });
+      off.push(function () { io.disconnect(); });
+    }
+
+    /* 4. STACKING CASE-STUDY CARDS */
+    var stack = doc.querySelector('[data-stack]');
+    var cards = stack ? Array.prototype.slice.call(stack.querySelectorAll('[data-card]')) : [];
+    if (cards.length > 1) {
+      var layout = function () {
+        var vh = win.innerHeight;
+        cards.forEach(function (c, i) {
+          if (i === cards.length - 1) return;
+          c.style.position = 'sticky';
+          c.style.top = Math.min(0, vh - c.offsetHeight) + 'px';
+          c.style.transformOrigin = '50% 100%';
+          c.style.willChange = 'transform';
+        });
+      };
+      var frame = 0;
+      var paint = function () {
+        frame = 0;
+        var vh = win.innerHeight;
+        cards.forEach(function (c, i) {
+          if (i === cards.length - 1) return;
+          var nx = cards[i + 1].getBoundingClientRect();
+          var p = clamp((vh - nx.top) / vh, 0, 1);
+          c.style.transform = p > 0 ? 'scale(' + (1 - 0.05 * p).toFixed(4) + ')' : '';
+          c.style.filter = p > 0 ? 'brightness(' + (1 - 0.4 * p).toFixed(3) + ')' : '';
+        });
+      };
+      var onScroll = function () { if (!frame) frame = requestAnimationFrame(paint); };
+      var relayout = function () { layout(); onScroll(); };
+      layout();
+      paint();
+      win.addEventListener('scroll', onScroll, { passive: true, capture: true });
+      win.addEventListener('resize', relayout);
+      var ro = null;
+      if ('ResizeObserver' in win) {
+        ro = new ResizeObserver(relayout);
+        cards.forEach(function (c) { ro.observe(c); });
+      }
+      if (doc.fonts && doc.fonts.ready) doc.fonts.ready.then(relayout);
+      off.push(function () {
+        win.removeEventListener('scroll', onScroll, { capture: true });
+        win.removeEventListener('resize', relayout);
+        if (ro) ro.disconnect();
+        cards.forEach(function (c) { c.style.position = ''; c.style.top = ''; c.style.transform = ''; c.style.filter = ''; });
+      });
+    }
+  }
+}
+
+history.scrollRestoration='manual';window.addEventListener('load',function(){var c=new Component();c.componentDidMount();window.__c=c;});</script>
+</body>
+</html>
