@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://umangjzx.github.io/kanishka_Resume/sitemap.xml

@@ -2,8 +2,10 @@
 
 Personal portfolio for Kanishka, Associate Brand Manager (Content), Coimbatore, India.
 
-- `project/Main.dc.html` – the portfolio page (Claude Design canvas component)
-- `project/canvas.json` – canvas layout index
-- `preview.html` – standalone copy that opens directly in a browser (no build step)
+- `index.html` – the deployable page (SEO-ready: title, description, canonical, Open Graph / Twitter cards, JSON-LD `Person`, semantic landmarks). Opens directly in a browser, no build step.
+- `project/Main.dc.html`, `project/canvas.json` – the design source (Claude Design canvas).
+- `build_index.py` – regenerates `index.html` from the design source: `python build_index.py`.
+- `og-image.png`, `favicon.svg`, `robots.txt`, `sitemap.xml` – share image, icon and crawler files.
+- `Kanishka_Resume.pdf` – résumé download.
 
-Open `preview.html` in Chrome to see it, including the scroll-driven animations.
+Canonical / sitemap URLs assume GitHub Pages at https://umangjzx.github.io/kanishka_Resume/.
